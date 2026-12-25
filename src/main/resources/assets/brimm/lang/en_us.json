@@ -112,14 +112,29 @@
   "item.${mod_id}.tmspmg": "TMSPMG Field Medic",
   "tooltip.${mod_id}.tmspmg": "Saving the bloody, broken, and bruised",
 
+  "item.${mod_id}.ukrainian_saboteur": "Ukrainian Saboteur's Vest",
+  "tooltip.${mod_id}.ukrainian_saboteur": "Kaboom?",
+
   "item.${mod_id}.berserk": "Berserk Vest",
   "tooltip.${mod_id}.berserk": "Scotland's Finest Export",
+
+  "item.${mod_id}.fbi": "FBI Body Armor",
+  "tooltip.${mod_id}.fbi": "",
+
+  "item.${mod_id}.fsb": "FSB Body Armor",
+  "tooltip.${mod_id}.fsb": "",
+
+  "item.${mod_id}.sso": "SSO Body Armor",
+  "tooltip.${mod_id}.sso": "",
 
   "item.${mod_id}.vanderer": "Vanderer Body Armor",
   "tooltip.${mod_id}.vanderer": "",
 
   "item.${mod_id}.bydlovka": "Bydlovka Vest",
   "tooltip.${mod_id}.bydlovka": "Rednecks of Europe",
+
+  "item.${mod_id}.qvik": "Qvik's Vest",
+  "tooltip.${mod_id}.qvik": "",
 
   "item.${mod_id}.concord": "Concord's Body Armor",
   "tooltip.${mod_id}.concord": "He skinned a bear for this",
@@ -256,8 +271,23 @@
   "item.${mod_id}.tmspmg_h": "TMSPMG Field Medic Hat",
   "tooltip.${mod_id}.tmspmg_h": "The squad’s designated problem solver",
 
+  "item.${mod_id}.ukrainian_saboteur_h": "Ukrainian Saboteur Helmet",
+  "tooltip.${mod_id}.ukrainian_saboteur_h": "Meet the demoman",
+
   "item.${mod_id}.berserk_h": "Berserk Beret",
   "tooltip.${mod_id}.berserk_h": "Proudly British. Proudly SAS.",
+
+  "item.${mod_id}.fbi_h": "FBI Helmet",
+  "tooltip.${mod_id}.fbi_h": "",
+
+  "item.${mod_id}.fsb_h": "FSB Helmet",
+  "tooltip.${mod_id}.fsb_h": "",
+
+  "item.${mod_id}.sso_h": "SSO Helmet",
+  "tooltip.${mod_id}.sso_h": "",
+
+  "item.${mod_id}.qvik_h": "Qvik's Hat",
+  "tooltip.${mod_id}.qvik_h": "",
 
   "item.${mod_id}.vanderer_h": "Vanderer Headwear",
   "tooltip.${mod_id}.vanderer_h": "",
@@ -367,11 +397,26 @@
   "item.${mod_id}.tmspmg_p": "TMSPMG Kneepads",
   "tooltip.${mod_id}.tmspmg_p": "",
 
+  "item.${mod_id}.ukrainian_saboteur_p": "Ukrainian Saboteur Kneepads",
+  "tooltip.${mod_id}.ukrainian_saboteur_p": "",
+
   "item.${mod_id}.berserk_p": "Berserk Kneepads",
   "tooltip.${mod_id}.berserk_p": "",
 
+  "item.${mod_id}.fbi_p": "FBI Kneepads",
+  "tooltip.${mod_id}.fbi_p": "",
+
+  "item.${mod_id}.fsb_p": "FSB Kneepads",
+  "tooltip.${mod_id}.fsb_p": "",
+
+  "item.${mod_id}.sso_p": "SSO Kneepads",
+  "tooltip.${mod_id}.sso_p": "",
+
   "item.${mod_id}.bydlovka_p": "Bydlovka Kneepads",
   "tooltip.${mod_id}.bydlovka_p": "",
+
+  "item.${mod_id}.qvik_p": "Qvik's Kneepads",
+  "tooltip.${mod_id}.qvik_p": "",
 
   "item.${mod_id}.concord_p": "Concord's Kneepads",
   "tooltip.${mod_id}.concord_p": "",
@@ -463,11 +508,26 @@
   "item.${mod_id}.tmspmg_b": "TMSPMG Boots",
   "tooltip.${mod_id}.tmspmg_b": "",
 
+  "item.${mod_id}.ukrainian_saboteur_b": "Ukrainian Saboteur Boots",
+  "tooltip.${mod_id}.ukrainian_saboteur_b": "",
+
   "item.${mod_id}.berserk_b": "Berserk Boots",
   "tooltip.${mod_id}.berserk_b": "",
 
+  "item.${mod_id}.fbi_b": "FBI Boots",
+  "tooltip.${mod_id}.fbi_b": "",
+
+  "item.${mod_id}.fsb_b": "FSB Boots",
+  "tooltip.${mod_id}.fsb_b": "",
+
+  "item.${mod_id}.sso_b": "SSO Boots",
+  "tooltip.${mod_id}.sso_b": "",
+
   "item.${mod_id}.bydlovka_b": "Bydlovka Boots",
   "tooltip.${mod_id}.bydlovka_b": "",
+
+  "item.${mod_id}.qvik_b": "Qvik's Boots",
+  "tooltip.${mod_id}.qvik_b": "",
 
   "item.${mod_id}.concord_b": "Concord's Boots",
   "tooltip.${mod_id}.concord_b": "",

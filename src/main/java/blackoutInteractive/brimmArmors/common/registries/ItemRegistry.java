@@ -90,6 +90,56 @@ public class ItemRegistry {
 
     // --- CHESTPLATES ---
 
+    public static final RegistryObject<BrimmArmor> CAP_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(Items.IRON_INGOT, 5),
+                    ig(Items.LEATHER, 10)),
+            "cap_h",
+            generateArmorSupplierHelmet("cap_h", BrimmRarity.COMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    2, 0f, 3, 570,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> PAKOL_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(Items.IRON_INGOT, 5),
+                    ig(Items.LEATHER, 10)),
+            "pakol_h",
+            generateArmorSupplierHelmet("pakol_h", BrimmRarity.COMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    2, 0f, 3, 570,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+
+    public static final RegistryObject<BrimmArmor> BASE_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(Items.IRON_INGOT, 15),
+                    ig(Items.LEATHER, 5)),
+            "base_h",
+            generateArmorSupplierHelmet("base_h", BrimmRarity.COMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    2, 0f, 3, 570,
+                    patches(OverlayPos.HUMANOID_HEAD,
+                            newmatrix().setTranslate(0.3065f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
     public static final RegistryObject<BrimmArmor> BASE = registerItemAndExecute(
             addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
                     ig(IRON_PLATE, 2),
@@ -100,8 +150,61 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    2, 0f, 8, 190,
+                    2, 0f, 8, 570,
                     nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> BASE_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(Items.IRON_INGOT, 4),
+                    ig(Items.LEATHER, 10)),
+            "base_p",
+            generateArmorSupplierLeggings("base_p", BrimmRarity.COMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    2f, 0f, 6, 570,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> BASE_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(Items.IRON_INGOT, 5),
+                    ig(Items.LEATHER, 5)),
+            "base_b",
+            generateArmorSupplierBoots("base_b", BrimmRarity.COMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    2f, 0f, 3, 570,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> CIVILIAN_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(Items.IRON_INGOT, 15),
+                    ig(Items.LEATHER, 5)),
+            "civilian_h",
+            generateArmorSupplierHelmet("civilian_h", BrimmRarity.COMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    2, 0f, 3, 570,
+                    patches(OverlayPos.HUMANOID_HEAD,
+                            newmatrix().setTranslate(0.3065f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
@@ -117,8 +220,61 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    2, 0f, 8, 190,
+                    2, 0f, 8, 570,
                     nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> CIVILIAN_KNEEPADS_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(Items.IRON_INGOT, 4),
+                    ig(Items.LEATHER, 10)),
+            "civilian_kneepads_p",
+            generateArmorSupplierLeggings("civilian_kneepads_p", BrimmRarity.COMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    2f, 0f, 6, 570,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> CIVILIAN_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(Items.IRON_INGOT, 5),
+                    ig(Items.LEATHER, 5)),
+            "civilian_b",
+            generateArmorSupplierBoots("civilian_b", BrimmRarity.COMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    2f, 0f, 3, 570,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> US_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(Items.IRON_INGOT, 15),
+                    ig(Items.LEATHER, 5)),
+            "us_h",
+            generateArmorSupplierHelmet("us_h", BrimmRarity.COMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    2, 0f, 3, 570,
+                    patches(OverlayPos.HUMANOID_HEAD,
+                            newmatrix().setTranslate(0.3075f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
@@ -134,8 +290,61 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    2, 0f, 8, 190,
+                    2, 0f, 8, 570,
                     nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> US_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(Items.IRON_INGOT, 4),
+                    ig(Items.LEATHER, 10)),
+            "us_p",
+            generateArmorSupplierLeggings("us_p", BrimmRarity.COMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    2f, 0f, 6, 570,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> US_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(Items.IRON_INGOT, 5),
+                    ig(Items.LEATHER, 5)),
+            "us_b",
+            generateArmorSupplierBoots("us_b", BrimmRarity.COMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    2f, 0f, 3, 570,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> UKRAINIAN_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(Items.IRON_INGOT, 15),
+                    ig(Items.LEATHER, 5)),
+            "ukrainian_h",
+            generateArmorSupplierHelmet("ukrainian_h", BrimmRarity.COMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    2, 0f, 3, 570,
+                    patches(OverlayPos.HUMANOID_HEAD,
+                            newmatrix().setTranslate(0.3065f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
@@ -151,9 +360,61 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    2, 0f, 8, 190,
+                    2, 0f, 8, 570,
                     patches(OverlayPos.HUMANOID_TORSO,
                             newmatrix().setTranslate(-0.07f, 0.162f, -0.218f).setRotate(-19, 0, 0).setScale(0.13f, 0.13f, 1)),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> UKRAINIAN_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(Items.IRON_INGOT, 4),
+                    ig(Items.LEATHER, 10)),
+            "ukrainian_p",
+            generateArmorSupplierLeggings("ukrainian_p", BrimmRarity.COMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    2f, 0f, 6, 570,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> UKRAINIAN_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(Items.IRON_INGOT, 5),
+                    ig(Items.LEATHER, 5)),
+            "ukrainian_b",
+            generateArmorSupplierBoots("ukrainian_b", BrimmRarity.COMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    2f, 0f, 3, 570,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> OSPREY_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(Items.IRON_INGOT, 15),
+                    ig(Items.LEATHER, 5)),
+            "osprey_h",
+            generateArmorSupplierHelmet("osprey_h", BrimmRarity.COMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    2, 0f, 3, 570,
+                    nopatches(),
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
@@ -169,8 +430,61 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    2, 0f, 8, 190,
+                    2, 0f, 8, 570,
                     nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> OSPREY_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(Items.IRON_INGOT, 4),
+                    ig(Items.LEATHER, 10)),
+            "osprey_p",
+            generateArmorSupplierLeggings("osprey_p", BrimmRarity.COMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    2f, 0f, 6, 570,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> OSPREY_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(Items.IRON_INGOT, 5),
+                    ig(Items.LEATHER, 5)),
+            "osprey_b",
+            generateArmorSupplierBoots("osprey_b", BrimmRarity.COMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    2f, 0f, 3, 570,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> SIX_B_FOUR_SEVEN_DARK_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(Items.IRON_INGOT, 15),
+                    ig(Items.LEATHER, 5)),
+            "six_b_four_seven_dark_h",
+            generateArmorSupplierHelmet("six_b_four_seven_dark_h", BrimmRarity.COMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    2, 0f, 3, 570,
+                    patches(OverlayPos.HUMANOID_HEAD,
+                            newmatrix().setTranslate(0.288f, -0.544f, -0.097f).setRotate(0, -90, -16).setScale(0.19f, 0.17f, 1)),
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
@@ -186,7 +500,59 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    2, 0f, 8, 190,
+                    2, 0f, 8, 570,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> RATNIK_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(Items.IRON_INGOT, 5),
+                    ig(Items.LEATHER, 5)),
+            "ratnik_b",
+            generateArmorSupplierBoots("ratnik_b", BrimmRarity.COMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    2f, 0f, 3, 570,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> RANTIK_BASIC_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(Items.IRON_INGOT, 4),
+                    ig(Items.LEATHER, 10)),
+            "ratnik_basic_p",
+            generateArmorSupplierLeggings("ratnik_basic_p", BrimmRarity.COMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    2f, 0f, 6, 570,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> VIETNAMESE_BASIC_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(Items.IRON_INGOT, 15),
+                    ig(Items.LEATHER, 5)),
+            "vietnamese_basic_h",
+            generateArmorSupplierHelmet("vietnamese_basic_h", BrimmRarity.COMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    2, 0f, 3, 570,
                     nopatches(),
                     noAddEffects(),
                     noPreventEffects(),
@@ -203,7 +569,39 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    2, 0f, 8, 190,
+                    2, 0f, 8, 570,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> ZCH_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(Items.IRON_INGOT, 15),
+                    ig(Items.LEATHER, 5)),
+            "zch_h",
+            generateArmorSupplierHelmet("zch_h", BrimmRarity.COMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    2, 0f, 3, 570,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> TSHFOUR_GREEN_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(Items.IRON_INGOT, 5),
+                    ig(Items.LEATHER, 10)),
+            "tshfour_green_h",
+            generateArmorSupplierHelmet("tshfour_green_h", BrimmRarity.COMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    2, 0f, 3, 570,
                     nopatches(),
                     noAddEffects(),
                     noPreventEffects(),
@@ -220,9 +618,62 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    2, 0f, 8, 190,
+                    2, 0f, 8, 570,
                     patches(OverlayPos.HUMANOID_TORSO,
                             newmatrix().setTranslate(-0.07f, 0.34f, -0.228f).setRotate(0, 0, 0).setScale(0.14f, 0.136f, 1)),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> DEFENDER_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(Items.IRON_INGOT, 4),
+                    ig(Items.LEATHER, 10)),
+            "defender_p",
+            generateArmorSupplierLeggings("defender_p", BrimmRarity.COMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    2f, 0f, 6, 570,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> DEFENDER_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(Items.IRON_INGOT, 5),
+                    ig(Items.LEATHER, 5)),
+            "defender_b",
+            generateArmorSupplierBoots("defender_b", BrimmRarity.COMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    2f, 0f, 3, 570,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> CIVILIAN_MEDIC_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(CIVILIAN_H, 1),
+                    ig(Items.DIAMOND, 2),
+                    ig(Items.IRON_INGOT, 15)),
+            "civilian_medic_h",
+            generateArmorSupplierHelmet("civilian_medic_h", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    3, 0f, 4, 720,
+                    nopatches(),
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
@@ -238,8 +689,64 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    3, 1.0f, 9, 240,
+                    3, 1.0f, 9, 720,
                     nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> CIVILIAN_MEDIC_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(CIVILIAN_KNEEPADS_P, 1),
+                    ig(Items.IRON_INGOT, 15),
+                    ig(Items.LEATHER, 10)),
+            "civilian_medic_p",
+            generateArmorSupplierLeggings("civilian_medic_p", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    2f, 0f, 7, 720,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> CIVILIAN_MEDIC_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(CIVILIAN_B, 1),
+                    ig(Items.IRON_INGOT, 15),
+                    ig(Items.LEATHER, 20)),
+            "civilian_medic_b",
+            generateArmorSupplierBoots("civilian_medic_b", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    2f, 0f, 4, 720,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> UKRAINIAN_MOBILIZED_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(UKRAINIAN_H, 1),
+                    ig(Items.DIAMOND, 2),
+                    ig(Items.IRON_INGOT, 15)),
+            "ukrainian_mobilized_h",
+            generateArmorSupplierHelmet("ukrainian_mobilized_h", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    3, 0f, 4, 720,
+                    patches(OverlayPos.HUMANOID_HEAD,
+                            newmatrix().setTranslate(0.3065f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
@@ -255,9 +762,80 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    3, 1, 9, 240,
+                    3, 1, 9, 720,
                     patches(OverlayPos.HUMANOID_TORSO,
                             newmatrix().setTranslate(-0.07f, 0.162f, -0.218f).setRotate(-19, 0, 0).setScale(0.13f, 0.13f, 1)),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> UKRAINIAN_MOBILIZED_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(UKRAINIAN_P, 1),
+                    ig(Items.IRON_INGOT, 15),
+                    ig(Items.LEATHER, 10)),
+            "ukrainian_mobilized_p",
+            generateArmorSupplierLeggings("ukrainian_mobilized_p", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    2f, 0f, 7, 720,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> UKRAINIAN_MOBILIZED_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(UKRAINIAN_B, 1),
+                    ig(Items.IRON_INGOT, 15),
+                    ig(Items.LEATHER, 20)),
+            "ukrainian_mobilized_b",
+            generateArmorSupplierBoots("ukrainian_mobilized_b", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    2f, 0f, 4, 720,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> ZABRALO_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(ZCH_H, 1),
+                    ig(Items.DIAMOND, 2),
+                    ig(Items.IRON_INGOT, 15)),
+            "zabralo_h",
+            generateArmorSupplierHelmet("zabralo_h", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    3, 0f, 4, 720,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> TSHFOUR_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(TSHFOUR_GREEN_H, 1),
+                    ig(Items.DIAMOND, 2),
+                    ig(Items.IRON_INGOT, 15)),
+            "tshfour_h",
+            generateArmorSupplierHelmet("tshfour_h", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    3, 0f, 4, 720,
+                    nopatches(),
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
@@ -273,7 +851,7 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    3, 1, 9, 240,
+                    3, 1, 9, 720,
                     patches(OverlayPos.HUMANOID_TORSO,
                             newmatrix().setTranslate(-0.07f, 0.34f, -0.228f).setRotate(0, 0, 0).setScale(0.14f, 0.136f, 1)),
                     addEffects(
@@ -281,6 +859,61 @@ public class ItemRegistry {
                     ),
                     noPreventEffects(),
                     noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> DEFENDER_MOBILIZED_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(DEFENDER_P, 1),
+                    ig(Items.IRON_INGOT, 15),
+                    ig(Items.LEATHER, 10)),
+            "defender_mobilized_p",
+            generateArmorSupplierLeggings("defender_mobilized_p", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    2f, 0f, 7, 720,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> DEFENDER_MOBILIZED_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(DEFENDER_B, 1),
+                    ig(Items.IRON_INGOT, 15),
+                    ig(Items.LEATHER, 20)),
+            "defender_mobilized_b",
+            generateArmorSupplierBoots("defender_mobilized_b", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    2f, 0f, 4, 720,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> US_MOBILIZED_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(US_H, 1),
+                    ig(Items.DIAMOND, 2),
+                    ig(Items.IRON_INGOT, 15)),
+            "us_mobilized_h",
+            generateArmorSupplierHelmet("us_mobilized_h", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    3, 0f, 4, 720,
+                    patches(OverlayPos.HUMANOID_HEAD,
+                            newmatrix().setTranslate(0.288f, -0.544f, -0.097f).setRotate(0, -90, -16).setScale(0.19f, 0.17f, 1)),
+                    noAddEffects(),
+                    noPreventEffects(),noAuraEffects()
             ));
 
     public static final RegistryObject<BrimmArmor> US_MOBILIZED = registerItemAndExecute(
@@ -293,12 +926,68 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    3, 1, 9, 240,
+                    3, 1, 9, 720,
                     patches(OverlayPos.HUMANOID_TORSO,
                             newmatrix().setTranslate(-0.07f, 0.162f, -0.218f).setRotate(-19, 0, 0).setScale(0.13f, 0.13f, 1)),
                     addEffects(
                             stdEff(MobEffects.FIRE_RESISTANCE)
                     ),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> US_MOBILIZED_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(US_P, 1),
+                    ig(Items.IRON_INGOT, 15),
+                    ig(Items.LEATHER, 10)),
+            "us_mobilized_p",
+            generateArmorSupplierLeggings("us_mobilized_p", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    2f, 0f, 7, 720,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> US_MOBILIZED_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(US_B, 1),
+                    ig(Items.IRON_INGOT, 15),
+                    ig(Items.LEATHER, 20)),
+            "us_mobilized_b",
+            generateArmorSupplierBoots("us_mobilized_b", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    2f, 0f, 4, 720,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> NATO_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(US_H, 1),
+                    ig(Items.DIAMOND, 2),
+                    ig(Items.IRON_INGOT, 15)),
+            "nato_h",
+            generateArmorSupplierHelmet("nato_h", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    3, 0f, 4, 720,
+                    patches(OverlayPos.HUMANOID_HEAD,
+                            newmatrix().setTranslate(0.3075f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
+                    noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
             ));
@@ -313,7 +1002,7 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    3, 1, 9, 240,
+                    3, 1, 9, 720,
                     patches(OverlayPos.HUMANOID_TORSO,
                             newmatrix().setTranslate(-0.1f, 0.138f, -0.202f).setRotate(-12f, 0, 0).setScale(0.188f, 0.185f, 1)),
                     noAddEffects(),
@@ -331,9 +1020,62 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    3, 1, 9, 240,
+                    3, 1, 9, 720,
                     patches(OverlayPos.HUMANOID_TORSO,
                             newmatrix().setTranslate(-0.1f, 0.138f, -0.202f).setRotate(-12f, 0, 0).setScale(0.188f, 0.185f, 1)),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> GENERIC_URBAN_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(Items.IRON_INGOT, 19),
+                    ig(Items.LEATHER, 20)),
+            "generic_urban_p",
+            generateArmorSupplierLeggings("generic_urban_p", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    2f, 0f, 7, 720,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> GENERIC_URBAN_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(Items.IRON_INGOT, 20),
+                    ig(Items.LEATHER, 25)),
+            "generic_urban_b",
+            generateArmorSupplierBoots("generic_urban_b", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    2f, 0f, 4, 720,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> A_POLICE_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(CAP_H, 1),
+                    ig(Items.DIAMOND, 2),
+                    ig(Items.IRON_INGOT, 15)),
+            "a_police_h",
+            generateArmorSupplierHelmet("a_police_h", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    3, 0f, 4, 720,
+                    nopatches(),
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
@@ -349,7 +1091,62 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    3, 1, 9, 240,
+                    3, 1, 9, 720,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> A_POLICE_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(BASE_P, 1),
+                    ig(Items.IRON_INGOT, 15),
+                    ig(Items.LEATHER, 10)),
+            "a_police_p",
+            generateArmorSupplierLeggings("a_police_p", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    2f, 0f, 7, 720,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> A_POLICE_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(BASE_B, 1),
+                    ig(Items.IRON_INGOT, 15),
+                    ig(Items.LEATHER, 20)),
+            "a_police_b",
+            generateArmorSupplierBoots("a_police_b", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    2f, 0f, 4, 720,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> R_POLICE_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(CAP_H, 1),
+                    ig(Items.DIAMOND, 2),
+                    ig(Items.IRON_INGOT, 15)),
+            "r_police_h",
+            generateArmorSupplierHelmet("r_police_h", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    3, 0f, 4, 720,
                     nopatches(),
                     noAddEffects(),
                     noPreventEffects(),
@@ -366,7 +1163,203 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    3, 1, 9, 240,
+                    3, 1, 9, 720,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> R_POLICE_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(BASE_P, 1),
+                    ig(Items.IRON_INGOT, 15),
+                    ig(Items.LEATHER, 10)),
+            "r_police_p",
+            generateArmorSupplierLeggings("r_police_p", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    2f, 0f, 7, 720,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> R_POLICE_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(BASE_B, 1),
+                    ig(Items.IRON_INGOT, 15),
+                    ig(Items.LEATHER, 20)),
+            "r_police_b",
+            generateArmorSupplierBoots("r_police_b", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    2f, 0f, 4, 720,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> COSSACK_RED_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(Items.DIAMOND, 2),
+                    ig(Items.IRON_INGOT, 30),
+                    ig(Items.LEATHER, 5)),
+            "cossack_red_h",
+            generateArmorSupplierHelmet("cossack_red_h", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    3, 0f, 4, 720,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> COSSACK_BLUE_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(Items.DIAMOND, 2),
+                    ig(Items.IRON_INGOT, 30),
+                    ig(Items.LEATHER, 5)),
+            "cossack_blue_h",
+            generateArmorSupplierHelmet("cossack_blue_h", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    3, 0f, 4, 720,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> ASSAULT_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(Items.DIAMOND, 2),
+                    ig(Items.IRON_INGOT, 30),
+                    ig(Items.LEATHER, 5)),
+            "assault_h",
+            generateArmorSupplierHelmet("assault_h", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    3, 0f, 4, 720,
+                    patches(OverlayPos.HUMANOID_HEAD,
+                            newmatrix().setTranslate(0.3075f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> ASSAULT = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
+                    ig(IRON_PLATE, 5),
+                    ig(Items.LEATHER, 10),
+                    ig(Items.BROWN_DYE, 5)),
+            "assault",
+            generateArmorSupplierChestplate("assault", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
+                    3, 1, 9, 720,
+                    patches(OverlayPos.HUMANOID_TORSO,
+                            newmatrix().setTranslate(-0.1435f, 0.2209f, -0.3f).setRotate(-6, 0, 0).setScale(0.14f, 0.136f, 1)),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> GENERIC_DARK_TAN_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(Items.IRON_INGOT, 19),
+                    ig(Items.LEATHER, 20)),
+            "generic_dark_tan_p",
+            generateArmorSupplierLeggings("generic_dark_tan_p", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    2f, 0f, 7, 720,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> GENERIC_DARK_TAN_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(Items.IRON_INGOT, 20),
+                    ig(Items.LEATHER, 25)),
+            "generic_dark_tan_b",
+            generateArmorSupplierBoots("generic_dark_tan_b", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    2f, 0f, 4, 720,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> PMC_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(BASE_H, 1),
+                    ig(Items.DIAMOND, 2),
+                    ig(Items.IRON_INGOT, 15)),
+            "pmc_h",
+            generateArmorSupplierHelmet("pmc_h", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    3, 0f, 4, 720,
+                    patches(OverlayPos.HUMANOID_HEAD,
+                            newmatrix().setTranslate(0.3075f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> PMC = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
+                    ig(BASE, 1),
+                    ig(IRON_PLATE, 3),
+                    ig(Items.YELLOW_DYE, 5)),
+            "pmc",
+            generateArmorSupplierChestplate("pmc", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
+                    3, 1, 9, 720,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> AIRFRAME_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(Items.DIAMOND, 2),
+                    ig(Items.IRON_INGOT, 30),
+                    ig(Items.LEATHER, 5)),
+            "airframe_h",
+            generateArmorSupplierHelmet("airframe_h", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    3, 0f, 4, 720,
                     nopatches(),
                     noAddEffects(),
                     noPreventEffects(),
@@ -383,7 +1376,7 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    3, 1, 9, 240,
+                    3, 1, 9, 720,
                     nopatches(),
                     addEffects(
                             stdEff(MobEffects.FIRE_RESISTANCE),
@@ -393,36 +1386,19 @@ public class ItemRegistry {
                     noAuraEffects()
             ));
 
-    public static final RegistryObject<BrimmArmor> ASSAULT = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
-                    ig(IRON_PLATE, 5),
-                    ig(Items.LEATHER, 10),
-                    ig(Items.BROWN_DYE, 5)),
-            "assault",
-            generateArmorSupplierChestplate("assault", BrimmRarity.UNCOMMON,
+    public static final RegistryObject<BrimmArmor> RATNIK_MOBILIZED_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(SIX_B_FOUR_SEVEN_DARK_H, 1),
+                    ig(Items.DIAMOND, 2),
+                    ig(Items.IRON_INGOT, 15)),
+            "ratnik_mobilized_h",
+            generateArmorSupplierHelmet("ratnik_mobilized_h", BrimmRarity.UNCOMMON,
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    3, 1, 9, 240,
-                    patches(OverlayPos.HUMANOID_TORSO,
-                            newmatrix().setTranslate(-0.1435f, 0.2209f, -0.3f).setRotate(-6, 0, 0).setScale(0.14f, 0.136f, 1)),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> PMC = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
-                    ig(BASE, 1),
-                    ig(IRON_PLATE, 3),
-                    ig(Items.YELLOW_DYE, 5)),
-            "pmc",
-            generateArmorSupplierChestplate("pmc", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    3, 1, 9, 240,
-                    nopatches(),
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    3, 0f, 4, 720,
+                    patches(OverlayPos.HUMANOID_HEAD,
+                            newmatrix().setTranslate(0.288f, -0.544f, -0.097f).setRotate(0, -90, -16).setScale(0.19f, 0.17f, 1)),
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
@@ -438,10 +1414,74 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    5, 1, 9, 280,
+                    5, 1, 9, 840,
                     nopatches(),
                     noAddEffects(),
                     noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> RATNIK_MOBILIZED_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(RANTIK_BASIC_P, 1),
+                    ig(Items.IRON_INGOT, 15),
+                    ig(Items.LEATHER, 10)),
+            "ratnik_mobilized_p",
+            generateArmorSupplierLeggings("ratnik_mobilized_p", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    2f, 0f, 7, 720,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> RATNIK_MOBILIZED_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(RATNIK_B, 1),
+                    ig(Items.IRON_INGOT, 15),
+                    ig(Items.LEATHER, 20)),
+            "ratnik_mobilized_b",
+            generateArmorSupplierBoots("ratnik_mobilized_b", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    2f, 0f, 4, 720,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> HAZARD_KIT_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(ZABRALO_H, 1),
+                    ig(Items.DIAMOND, 8),
+                    ig(Items.IRON_INGOT, 5)),
+            "hazard_kit_h",
+            generateArmorSupplierHelmet("hazard_kit_h", BrimmRarity.RARE,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    5, 0f, 4, 840,
+                    patches(OverlayPos.HUMANOID_HEAD,
+                            newmatrix().setTranslate(0.288f, -0.544f, -0.097f).setRotate(0, -90, -16).setScale(0.19f, 0.17f, 1)),
+                    noAddEffects(),
+                    preventEffects(
+                            MobEffects.POISON,
+                            MobEffects.BLINDNESS,
+                            MobEffects.HUNGER,
+                            MobEffects.CONFUSION,
+                            MobEffects.WITHER,
+                            MobEffects.MOVEMENT_SLOWDOWN,
+                            MobEffects.WEAKNESS
+                    ),
                     noAuraEffects()
             ));
 
@@ -455,7 +1495,62 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    5, 1, 9, 280,
+                    5, 1, 9, 840,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> HAZARD_KIT_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(DEFENDER_MOBILIZED_P, 1),
+                    ig(Items.DIAMOND, 5),
+                    ig(Items.IRON_INGOT, 5)),
+            "hazard_kit_p",
+            generateArmorSupplierLeggings("hazard_kit_p", BrimmRarity.RARE,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    4f, 0f, 7, 840,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> HAZARD_KIT_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(DEFENDER_MOBILIZED_B, 1),
+                    ig(Items.DIAMOND, 5),
+                    ig(Items.IRON_INGOT, 5)),
+            "hazard_kit_b",
+            generateArmorSupplierBoots("hazard_kit_b", BrimmRarity.RARE,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    3f, 0f, 4, 840,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> US_VETERAN_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(US_MOBILIZED_H, 1),
+                    ig(Items.DIAMOND, 8),
+                    ig(Items.IRON_INGOT, 5)),
+            "us_veteran_h",
+            generateArmorSupplierHelmet("us_veteran_h", BrimmRarity.RARE,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    5, 0f, 4, 840,
                     nopatches(),
                     noAddEffects(),
                     noPreventEffects(),
@@ -473,8 +1568,64 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    5, 1, 9, 280,
+                    5, 1, 9, 840,
                     nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> US_VETERAN_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(US_MOBILIZED_P, 1),
+                    ig(Items.DIAMOND, 5),
+                    ig(Items.IRON_INGOT, 5)),
+            "us_veteran_p",
+            generateArmorSupplierLeggings("us_veteran_p", BrimmRarity.RARE,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    4f, 0f, 7, 840,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> US_VETERAN_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(US_MOBILIZED_B, 1),
+                    ig(Items.DIAMOND, 5),
+                    ig(Items.IRON_INGOT, 5)),
+            "us_veteran_b",
+            generateArmorSupplierBoots("us_veteran_b", BrimmRarity.RARE,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    3f, 0f, 4, 840,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> SWAT_KIT_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(A_POLICE_H, 1),
+                    ig(Items.DIAMOND, 8),
+                    ig(Items.IRON_INGOT, 5)),
+            "swat_kit_h",
+            generateArmorSupplierHelmet("swat_kit_h", BrimmRarity.RARE,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    5, 0f, 4, 840,
+                    patches(OverlayPos.HUMANOID_HEAD,
+                            newmatrix().setTranslate(0.3065f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
@@ -490,7 +1641,62 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    5, 1, 9, 280,
+                    5, 1, 9, 840,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> SWAT_KIT_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(A_POLICE_P, 1),
+                    ig(Items.DIAMOND, 5),
+                    ig(Items.IRON_INGOT, 5)),
+            "swat_kit_p",
+            generateArmorSupplierLeggings("swat_kit_p", BrimmRarity.RARE,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    4f, 0f, 7, 840,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> SWAT_KIT_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(A_POLICE_B, 1),
+                    ig(Items.DIAMOND, 5),
+                    ig(Items.IRON_INGOT, 5)),
+            "swat_kit_b",
+            generateArmorSupplierBoots("swat_kit_b", BrimmRarity.RARE,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    3f, 0f, 4, 840,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> SOBR_KIT_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(R_POLICE_H, 1),
+                    ig(Items.DIAMOND, 8),
+                    ig(Items.IRON_INGOT, 5)),
+            "sobr_kit_h",
+            generateArmorSupplierHelmet("sobr_kit_h", BrimmRarity.RARE,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    5, 0f, 4, 840,
                     nopatches(),
                     noAddEffects(),
                     noPreventEffects(),
@@ -507,10 +1713,74 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    5, 1, 9, 280,
+                    5, 1, 9, 840,
                     nopatches(),
                     noAddEffects(),
                     noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> SOBR_KIT_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(R_POLICE_P, 1),
+                    ig(Items.DIAMOND, 5),
+                    ig(Items.IRON_INGOT, 5)),
+            "sobr_kit_p",
+            generateArmorSupplierLeggings("sobr_kit_p", BrimmRarity.RARE,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    4f, 0f, 7, 840,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> SOBR_KIT_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(R_POLICE_B, 1),
+                    ig(Items.DIAMOND, 5),
+                    ig(Items.IRON_INGOT, 5)),
+            "sobr_kit_b",
+            generateArmorSupplierBoots("sobr_kit_b", BrimmRarity.RARE,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    3f, 0f, 4, 840,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> CQB_KIT_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(BASE_H, 1),
+                    ig(Items.DIAMOND, 10),
+                    ig(Items.IRON_INGOT, 20)),
+            "cqb_kit_h",
+            generateArmorSupplierHelmet("cqb_kit_h", BrimmRarity.RARE,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    5, 0f, 4, 840,
+                    patches(OverlayPos.HUMANOID_HEAD,
+                            newmatrix().setTranslate(0.3065f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
+                    noAddEffects(),
+                    preventEffects(
+                            MobEffects.POISON,
+                            MobEffects.BLINDNESS,
+                            MobEffects.HUNGER,
+                            MobEffects.CONFUSION,
+                            MobEffects.WITHER,
+                            MobEffects.MOVEMENT_SLOWDOWN,
+                            MobEffects.WEAKNESS
+                    ),
                     noAuraEffects()
             ));
 
@@ -525,8 +1795,66 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    5, 1, 9, 280,
+                    5, 1, 9, 840,
                     nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> CQB_KIT_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(RATNIK_MOBILIZED_P, 1),
+                    ig(Items.DIAMOND, 5),
+                    ig(Items.IRON_INGOT, 20),
+                    ig(Items.LEATHER, 10)),
+            "cqb_kit_p",
+            generateArmorSupplierLeggings("cqb_kit_p", BrimmRarity.RARE,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    4f, 0f, 7, 840,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> CQB_KIT_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(BASE_B, 1),
+                    ig(Items.DIAMOND, 5),
+                    ig(Items.IRON_INGOT, 20),
+                    ig(Items.LEATHER, 20)),
+            "cqb_kit_b",
+            generateArmorSupplierBoots("cqb_kit_b", BrimmRarity.RARE,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    3f, 0f, 4, 840,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> UKRAINIAN_VETERAN_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(UKRAINIAN_MOBILIZED_H, 1),
+                    ig(Items.DIAMOND, 8),
+                    ig(Items.IRON_INGOT, 5)),
+            "ukrainian_veteran_h",
+            generateArmorSupplierHelmet("ukrainian_veteran_h", BrimmRarity.RARE,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    5, 0f, 4, 840,
+                    patches(OverlayPos.HUMANOID_HEAD,
+                            newmatrix().setTranslate(0.3065f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
@@ -542,9 +1870,64 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    5, 1, 9, 280,
+                    5, 1, 9, 840,
                     patches(OverlayPos.HUMANOID_TORSO,
                             newmatrix().setTranslate(-0.07f, 0.162f, -0.218f).setRotate(-19, 0, 0).setScale(0.13f, 0.13f, 1)),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> UKRAINIAN_VETERAN_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(UKRAINIAN_MOBILIZED_P, 1),
+                    ig(Items.DIAMOND, 5),
+                    ig(Items.IRON_INGOT, 5)),
+            "ukrainian_veteran_p",
+            generateArmorSupplierLeggings("ukrainian_veteran_p", BrimmRarity.RARE,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    4f, 0f, 7, 840,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> UKRAINIAN_VETERAN_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(UKRAINIAN_MOBILIZED_B, 1),
+                    ig(Items.DIAMOND, 5),
+                    ig(Items.IRON_INGOT, 5)),
+            "ukrainian_veteran_b",
+            generateArmorSupplierBoots("ukrainian_veteran_b", BrimmRarity.RARE,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    3f, 0f, 4, 840,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> PRESS_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(CIVILIAN_H, 1),
+                    ig(Items.DIAMOND, 10),
+                    ig(Items.IRON_INGOT, 15)),
+            "press_h",
+            generateArmorSupplierHelmet("press_h", BrimmRarity.RARE,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    5, 0f, 4, 840,
+                    nopatches(),
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
@@ -561,719 +1944,28 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    5, 1, 9, 280,
+                    5, 1, 9, 840,
                     nopatches(),
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
             ));
 
-    public static final RegistryObject<BrimmArmor> SPN = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
-                    ig(DIAMOND_PLATE, 2),
-                    ig(IRON_PLATE, 5),
-                    ig(Items.LEATHER, 10),
-                    ig(Items.BROWN_DYE, 5)),
-            "spn",
-            generateArmorSupplierChestplate("spn", BrimmRarity.RARE,
+    public static final RegistryObject<BrimmArmor> PRESS_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(CIVILIAN_B, 1),
+                    ig(Items.DIAMOND, 5),
+                    ig(Items.IRON_INGOT, 20),
+                    ig(Items.LEATHER, 20)),
+            "press_b",
+            generateArmorSupplierBoots("press_b", BrimmRarity.RARE,
                     newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    5, 1, 9, 280,
-                    patches(OverlayPos.HUMANOID_TORSO,
-                            newmatrix().setTranslate(-0.134f, 0.224f, -0.2974f).setRotate(-5, 0, 0).setScale(0.127f, 0.1379f, 1)),
-                    addEffects(
-                            stdEff(MobEffects.FIRE_RESISTANCE)
-                    ),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> RATNIK_VETERAN = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
-                    ig(RATNIK_MOBILIZED, 1),
-                    ig(DIAMOND_PLATE, 2),
-                    ig(Items.GREEN_DYE, 5)),
-            "ratnik_veteran",
-            generateArmorSupplierChestplate("ratnik_veteran", BrimmRarity.RARE,
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
                     newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    5, 1, 9, 280,
-                    nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> HORSE = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
-                    ig(DIAMOND_PLATE, 2),
-                    ig(IRON_PLATE, 5),
-                    ig(Items.LEATHER, 10),
-                    ig(Items.BROWN_DYE, 5)),
-            "horse",
-            generateArmorSupplierChestplate("horse", BrimmRarity.RARE,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    5, 1, 9, 280,
-                    patches(OverlayPos.HUMANOID_TORSO,
-                            newmatrix().setTranslate(-0.062f, 0.132f, -0.199f).setRotate(-12, 0, 0).setScale(0.15f, 0.1385f, 1)),
-                    addEffects(
-                            stdEff(MobEffects.FIRE_RESISTANCE)
-                    ),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> GUARD = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
-                    ig(PMC, 1),
-                    ig(DIAMOND_PLATE, 2),
-                    ig(Items.YELLOW_DYE, 5)),
-            "guard",
-            generateArmorSupplierChestplate("guard", BrimmRarity.RARE,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    5, 1, 9, 280,
-                    nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> TMSPMG = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
-                    ig(CIVILIAN_MEDIC, 1),
-                    ig(NETHER_PLATE, 2),
-                    ig(DIAMOND_PLATE, 2),
-                    ig(Items.YELLOW_DYE, 5),
-                    ig(Items.CACTUS, 3)),
-            "tmspmg",
-            generateArmorSupplierChestplate("tmspmg", BrimmRarity.EPIC,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    5, 1, 10, 310,
-                    nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> BERSERK = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
-                    ig(OSPREY, 1),
-                    ig(NETHER_PLATE, 2),
-                    ig(DIAMOND_PLATE, 2),
-                    ig(IRON_PLATE, 5),
-                    ig(Items.IRON_AXE, 1)),
-            "berserk",
-            generateArmorSupplierChestplate("berserk", BrimmRarity.EPIC,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    5, 1, 10, 310,
-                    nopatches(),
-                    addEffects(
-                            stdEff(MobEffects.FIRE_RESISTANCE)
-                    ),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> VANDERER = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
-                    ig(GUARD, 1),
-                    ig(NETHER_PLATE, 2),
-                    ig(Items.BLAZE_POWDER, 5)),
-            "vanderer",
-            generateArmorSupplierChestplate("vanderer", BrimmRarity.EPIC,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    5, 1, 10, 310,
-                    patches(OverlayPos.HUMANOID_TORSO,
-                    		newmatrix().setTranslate(-0.07f, 0.287f, -0.228f).setRotate(0, 0, 0).setScale(0.14f, 0.1373f, 1)),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-    ));
-
-    public static final RegistryObject<BrimmArmor> BYDLOVKA = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
-                    ig(RATNIK_VETERAN, 1),
-                    ig(NETHER_PLATE, 2),
-                    ig(Items.RABBIT_FOOT, 1)),
-            "bydlovka",
-            generateArmorSupplierChestplate("bydlovka", BrimmRarity.EPIC,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    5, 1, 10, 310,
-                    patches(OverlayPos.HUMANOID_TORSO,
-                            newmatrix().setTranslate(-0.07f, 0.162f, -0.218f).setRotate(-19, 0, 0).setScale(0.13f, 0.13f, 1)),
-                    addEffects(
-                            stdEff(MobEffects.FIRE_RESISTANCE)
-                    ),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> CONCORD = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
-                    ig(NETHER_PLATE, 2),
-                    ig(DIAMOND_PLATE, 2),
-                    ig(IRON_PLATE, 5),
-                    ig(Items.LEATHER, 10),
-                    ig(Items.TNT, 5)),
-            "concord",
-            generateArmorSupplierChestplate("concord", BrimmRarity.EPIC,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    5, 1, 10, 310,
-                    nopatches(),
-                    addEffects(
-                            stdEff(MobEffects.FIRE_RESISTANCE)
-                    ),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> TARO = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
-                    ig(CQB_KIT, 1),
-                    ig(NETHER_PLATE, 2),
-                    ig(Items.BLACK_DYE, 5)),
-            "taro",
-            generateArmorSupplierChestplate("taro", BrimmRarity.EPIC,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    5, 1, 10, 310,
-                    nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> MEDIC = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
-                    ig(CIVILIAN_MEDIC, 1),
-                    ig(NETHER_PLATE, 2),
-                    ig(DIAMOND_PLATE, 2),
-                    ig(Items.GOLDEN_APPLE, 5)),
-            "medic",
-            generateArmorSupplierChestplate("medic", BrimmRarity.EPIC,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    5, 1, 10, 310,
-                    nopatches(),
-                    addEffects(
-                            stdEff(MobEffects.REGENERATION, 3)
-                    ),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> MAID = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
-                    ig(CIVILIAN, 1),
-                    ig(NETHER_PLATE, 2),
-                    ig(DIAMOND_PLATE, 2),
-                    ig(IRON_PLATE, 3),
-                    ig(Items.MILK_BUCKET, 1)),
-            "maid",
-            generateArmorSupplierChestplate("maid", BrimmRarity.EPIC,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    5, 1, 10, 310,
-                    nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> KILLA = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
-                    ig(HAZARD_KIT, 1),
-                    ig(NETHER_PLATE, 2),
-                    ig(Items.FIRE_CHARGE, 1)),
-            "killa",
-            generateArmorSupplierChestplate("killa", BrimmRarity.EPIC,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    5, 1, 10, 310,
-                    nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> SAPER = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
-                    ig(VIETNAMESE_BASIC, 1),
-                    ig(NETHER_PLATE, 2),
-                    ig(DIAMOND_PLATE, 2),
-                    ig(IRON_PLATE, 3),
-                    ig(Items.TNT, 3)),
-            "saper",
-            generateArmorSupplierChestplate("saper", BrimmRarity.EPIC,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    5, 1, 10, 310,
-                    nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-    ));
-
-    public static final RegistryObject<BrimmArmor> GHOST = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
-                    ig(OSPREY, 1),
-                    ig(NETHER_PLATE, 2),
-                    ig(DIAMOND_PLATE, 2),
-                    ig(IRON_PLATE, 3),
-                    ig(Items.BLACK_DYE, 5)),
-            "ghost",
-            generateArmorSupplierChestplate("ghost", BrimmRarity.EPIC,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
-                    5, 1, 10, 310,
-                    nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-    ));
-
-    // --- HELMETS ---
-
-    public static final RegistryObject<BrimmArmor> BASE_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(Items.IRON_INGOT, 15),
-                    ig(Items.LEATHER, 5)),
-            "base_h",
-            generateArmorSupplierHelmet("base_h", BrimmRarity.COMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    2, 0f, 3, 190,
-                    patches(OverlayPos.HUMANOID_HEAD,
-                    		newmatrix().setTranslate(0.3065f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-    ));
-
-    public static final RegistryObject<BrimmArmor> CIVILIAN_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(Items.IRON_INGOT, 15),
-                    ig(Items.LEATHER, 5)),
-            "civilian_h",
-            generateArmorSupplierHelmet("civilian_h", BrimmRarity.COMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    2, 0f, 3, 190,
-                    patches(OverlayPos.HUMANOID_HEAD,
-                            newmatrix().setTranslate(0.3065f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> US_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(Items.IRON_INGOT, 15),
-                    ig(Items.LEATHER, 5)),
-            "us_h",
-            generateArmorSupplierHelmet("us_h", BrimmRarity.COMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    2, 0f, 3, 190,
-                    patches(OverlayPos.HUMANOID_HEAD,
-                            newmatrix().setTranslate(0.3075f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> UKRAINIAN_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(Items.IRON_INGOT, 15),
-                    ig(Items.LEATHER, 5)),
-            "ukrainian_h",
-            generateArmorSupplierHelmet("ukrainian_h", BrimmRarity.COMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    2, 0f, 3, 190,
-                    patches(OverlayPos.HUMANOID_HEAD,
-                            newmatrix().setTranslate(0.3065f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> OSPREY_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(Items.IRON_INGOT, 15),
-                    ig(Items.LEATHER, 5)),
-            "osprey_h",
-            generateArmorSupplierHelmet("osprey_h", BrimmRarity.COMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    2, 0f, 3, 190,
-                    nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> SIX_B_FOUR_SEVEN_DARK_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(Items.IRON_INGOT, 15),
-                    ig(Items.LEATHER, 5)),
-            "six_b_four_seven_dark_h",
-            generateArmorSupplierHelmet("six_b_four_seven_dark_h", BrimmRarity.COMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    2, 0f, 3, 190,
-                    patches(OverlayPos.HUMANOID_HEAD,
-                            newmatrix().setTranslate(0.288f, -0.544f, -0.097f).setRotate(0, -90, -16).setScale(0.19f, 0.17f, 1)),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> VIETNAMESE_BASIC_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(Items.IRON_INGOT, 15),
-                    ig(Items.LEATHER, 5)),
-            "vietnamese_basic_h",
-            generateArmorSupplierHelmet("vietnamese_basic_h", BrimmRarity.COMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    2, 0f, 3, 190,
-                    nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> ZCH_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(Items.IRON_INGOT, 15),
-                    ig(Items.LEATHER, 5)),
-            "zch_h",
-            generateArmorSupplierHelmet("zch_h", BrimmRarity.COMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    2, 0f, 3, 190,
-                    nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> TSHFOUR_GREEN_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(Items.IRON_INGOT, 5),
-                    ig(Items.LEATHER, 10)),
-            "tshfour_green_h",
-            generateArmorSupplierHelmet("tshfour_green_h", BrimmRarity.COMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    2, 0f, 3, 190,
-                    nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> CAP_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(Items.IRON_INGOT, 5),
-                    ig(Items.LEATHER, 10)),
-            "cap_h",
-            generateArmorSupplierHelmet("cap_h", BrimmRarity.COMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    2, 0f, 3, 190,
-                    nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> PAKOL_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(Items.IRON_INGOT, 5),
-                    ig(Items.LEATHER, 10)),
-            "pakol_h",
-            generateArmorSupplierHelmet("pakol_h", BrimmRarity.COMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    2, 0f, 3, 190,
-                    nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> CIVILIAN_MEDIC_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(CIVILIAN_H, 1),
-                    ig(Items.DIAMOND, 2),
-                    ig(Items.IRON_INGOT, 15)),
-            "civilian_medic_h",
-            generateArmorSupplierHelmet("civilian_medic_h", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    3, 0f, 4, 240,
-                    nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> UKRAINIAN_MOBILIZED_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(UKRAINIAN_H, 1),
-                    ig(Items.DIAMOND, 2),
-                    ig(Items.IRON_INGOT, 15)),
-            "ukrainian_mobilized_h",
-            generateArmorSupplierHelmet("ukrainian_mobilized_h", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    3, 0f, 4, 240,
-                    patches(OverlayPos.HUMANOID_HEAD,
-                            newmatrix().setTranslate(0.3065f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> ZABRALO_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(ZCH_H, 1),
-                    ig(Items.DIAMOND, 2),
-                    ig(Items.IRON_INGOT, 15)),
-            "zabralo_h",
-            generateArmorSupplierHelmet("zabralo_h", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    3, 0f, 4, 240,
-                    nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> US_MOBILIZED_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(US_H, 1),
-                    ig(Items.DIAMOND, 2),
-                    ig(Items.IRON_INGOT, 15)),
-            "us_mobilized_h",
-            generateArmorSupplierHelmet("us_mobilized_h", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    3, 0f, 4, 240,
-                    patches(OverlayPos.HUMANOID_HEAD,
-                            newmatrix().setTranslate(0.288f, -0.544f, -0.097f).setRotate(0, -90, -16).setScale(0.19f, 0.17f, 1)),
-                    noAddEffects(),
-                    noPreventEffects(),noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> NATO_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(US_H, 1),
-                    ig(Items.DIAMOND, 2),
-                    ig(Items.IRON_INGOT, 15)),
-            "nato_h",
-            generateArmorSupplierHelmet("nato_h", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    3, 0f, 4, 240,
-                    patches(OverlayPos.HUMANOID_HEAD,
-                            newmatrix().setTranslate(0.3075f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> A_POLICE_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(CAP_H, 1),
-                    ig(Items.DIAMOND, 2),
-                    ig(Items.IRON_INGOT, 15)),
-            "a_police_h",
-            generateArmorSupplierHelmet("a_police_h", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    3, 0f, 4, 240,
-                    nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> R_POLICE_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(CAP_H, 1),
-                    ig(Items.DIAMOND, 2),
-                    ig(Items.IRON_INGOT, 15)),
-            "r_police_h",
-            generateArmorSupplierHelmet("r_police_h", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    3, 0f, 4, 240,
-                    nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> RATNIK_MOBILIZED_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(SIX_B_FOUR_SEVEN_DARK_H, 1),
-                    ig(Items.DIAMOND, 2),
-                    ig(Items.IRON_INGOT, 15)),
-            "ratnik_mobilized_h",
-            generateArmorSupplierHelmet("ratnik_mobilized_h", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    3, 0f, 4, 240,
-                    patches(OverlayPos.HUMANOID_HEAD,
-                            newmatrix().setTranslate(0.288f, -0.544f, -0.097f).setRotate(0, -90, -16).setScale(0.19f, 0.17f, 1)),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> AIRFRAME_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(Items.DIAMOND, 2),
-                    ig(Items.IRON_INGOT, 30),
-                    ig(Items.LEATHER, 5)),
-            "airframe_h",
-            generateArmorSupplierHelmet("airframe_h", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    3, 0f, 4, 240,
-                    nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> ASSAULT_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(Items.DIAMOND, 2),
-                    ig(Items.IRON_INGOT, 30),
-                    ig(Items.LEATHER, 5)),
-            "assault_h",
-            generateArmorSupplierHelmet("assault_h", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    3, 0f, 4, 240,
-                    patches(OverlayPos.HUMANOID_HEAD,
-                            newmatrix().setTranslate(0.3075f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> PMC_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(BASE_H, 1),
-                    ig(Items.DIAMOND, 2),
-                    ig(Items.IRON_INGOT, 15)),
-            "pmc_h",
-            generateArmorSupplierHelmet("pmc_h", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    3, 0f, 4, 240,
-                    patches(OverlayPos.HUMANOID_HEAD,
-                            newmatrix().setTranslate(0.3075f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> TSHFOUR_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(TSHFOUR_GREEN_H, 1),
-                    ig(Items.DIAMOND, 2),
-                    ig(Items.IRON_INGOT, 15)),
-            "tshfour_h",
-            generateArmorSupplierHelmet("tshfour_h", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    3, 0f, 4, 240,
-                    nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> COSSACK_RED_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(Items.DIAMOND, 2),
-                    ig(Items.IRON_INGOT, 30),
-                    ig(Items.LEATHER, 5)),
-            "cossack_red_h",
-            generateArmorSupplierHelmet("cossack_red_h", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    3, 0f, 4, 240,
-                    nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> COSSACK_BLUE_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(Items.DIAMOND, 2),
-                    ig(Items.IRON_INGOT, 30),
-                    ig(Items.LEATHER, 5)),
-            "cossack_blue_h",
-            generateArmorSupplierHelmet("cossack_blue_h", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    3, 0f, 4, 240,
-                    nopatches(),
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    3f, 0f, 4, 840,
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
@@ -1289,7 +1981,7 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    5, 0f, 4, 240,
+                    5, 0f, 4, 840,
                     patches(OverlayPos.HUMANOID_HEAD,
                             newmatrix().setTranslate(0.288f, -0.544f, -0.097f).setRotate(0, -90, -16).setScale(0.19f, 0.17f, 1)),
                     noAddEffects(),
@@ -1297,140 +1989,56 @@ public class ItemRegistry {
                     noAuraEffects()
             ));
 
-    public static final RegistryObject<BrimmArmor> HAZARD_KIT_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(ZABRALO_H, 1),
-                    ig(Items.DIAMOND, 8),
-                    ig(Items.IRON_INGOT, 5)),
-            "hazard_kit_h",
-            generateArmorSupplierHelmet("hazard_kit_h", BrimmRarity.RARE,
+    public static final RegistryObject<BrimmArmor> RATNIK_VETERAN = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
+                    ig(RATNIK_MOBILIZED, 1),
+                    ig(DIAMOND_PLATE, 2),
+                    ig(Items.GREEN_DYE, 5)),
+            "ratnik_veteran",
+            generateArmorSupplierChestplate("ratnik_veteran", BrimmRarity.RARE,
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    5, 0f, 4, 240,
-                    patches(OverlayPos.HUMANOID_HEAD,
-                            newmatrix().setTranslate(0.288f, -0.544f, -0.097f).setRotate(0, -90, -16).setScale(0.19f, 0.17f, 1)),
-                    noAddEffects(),
-                    preventEffects(
-                            MobEffects.POISON,
-                            MobEffects.BLINDNESS,
-                            MobEffects.HUNGER,
-                            MobEffects.CONFUSION,
-                            MobEffects.WITHER,
-                            MobEffects.MOVEMENT_SLOWDOWN,
-                            MobEffects.WEAKNESS
-                    ),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> US_VETERAN_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(US_MOBILIZED_H, 1),
-                    ig(Items.DIAMOND, 8),
-                    ig(Items.IRON_INGOT, 5)),
-            "us_veteran_h",
-            generateArmorSupplierHelmet("us_veteran_h", BrimmRarity.RARE,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    5, 0f, 4, 240,
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
+                    5, 1, 9, 840,
                     nopatches(),
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
             ));
 
-    public static final RegistryObject<BrimmArmor> UKRAINIAN_VETERAN_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(UKRAINIAN_MOBILIZED_H, 1),
-                    ig(Items.DIAMOND, 8),
+    public static final RegistryObject<BrimmArmor> RATNIK_VETERAN_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(RATNIK_MOBILIZED_P, 1),
+                    ig(Items.DIAMOND, 5),
                     ig(Items.IRON_INGOT, 5)),
-            "ukrainian_veteran_h",
-            generateArmorSupplierHelmet("ukrainian_veteran_h", BrimmRarity.RARE,
+            "ratnik_veteran_p",
+            generateArmorSupplierLeggings("ratnik_veteran_p", BrimmRarity.RARE,
                     newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    5, 0f, 4, 240,
-                    patches(OverlayPos.HUMANOID_HEAD,
-                            newmatrix().setTranslate(0.3065f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    4f, 0f, 7, 840,
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
             ));
 
-    public static final RegistryObject<BrimmArmor> SWAT_KIT_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(A_POLICE_H, 1),
-                    ig(Items.DIAMOND, 8),
+    public static final RegistryObject<BrimmArmor> RATNIK_VETERAN_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(RATNIK_MOBILIZED_B, 1),
+                    ig(Items.DIAMOND, 5),
                     ig(Items.IRON_INGOT, 5)),
-            "swat_kit_h",
-            generateArmorSupplierHelmet("swat_kit_h", BrimmRarity.RARE,
+            "ratnik_veteran_b",
+            generateArmorSupplierBoots("ratnik_veteran_b", BrimmRarity.RARE,
                     newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    5, 0f, 4, 240,
-                    patches(OverlayPos.HUMANOID_HEAD,
-                            newmatrix().setTranslate(0.3065f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> SOBR_KIT_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(R_POLICE_H, 1),
-                    ig(Items.DIAMOND, 8),
-                    ig(Items.IRON_INGOT, 5)),
-            "sobr_kit_h",
-            generateArmorSupplierHelmet("sobr_kit_h", BrimmRarity.RARE,
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
                     newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    5, 0f, 4, 240,
-                    nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> CQB_KIT_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(BASE_H, 1),
-                    ig(Items.DIAMOND, 10),
-                    ig(Items.IRON_INGOT, 20)),
-            "cqb_kit_h",
-            generateArmorSupplierHelmet("cqb_kit_h", BrimmRarity.RARE,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    5, 0f, 4, 240,
-                    patches(OverlayPos.HUMANOID_HEAD,
-                            newmatrix().setTranslate(0.3065f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
-                    noAddEffects(),
-                    preventEffects(
-                            MobEffects.POISON,
-                            MobEffects.BLINDNESS,
-                            MobEffects.HUNGER,
-                            MobEffects.CONFUSION,
-                            MobEffects.WITHER,
-                            MobEffects.MOVEMENT_SLOWDOWN,
-                            MobEffects.WEAKNESS
-                    ),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> PRESS_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(CIVILIAN_H, 1),
-                    ig(Items.DIAMOND, 10),
-                    ig(Items.IRON_INGOT, 15)),
-            "press_h",
-            generateArmorSupplierHelmet("press_h", BrimmRarity.RARE,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    5, 0f, 4, 240,
-                    nopatches(),
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    3f, 0f, 4, 840,
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
@@ -1447,19 +2055,19 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    5, 0f, 4, 240,
+                    5, 0f, 4, 840,
                     patches(OverlayPos.HUMANOID_HEAD,
-                    		newmatrix().setTranslate(0.3075f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
+                            newmatrix().setTranslate(0.3075f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
                     noAddEffects(),
                     preventEffects(
-                    		MobEffects.POISON,
-                    		MobEffects.BLINDNESS,
-                    		MobEffects.HUNGER,
-                    		MobEffects.CONFUSION,
-                    		MobEffects.WITHER,
-                    		MobEffects.MOVEMENT_SLOWDOWN,
-                    		MobEffects.WEAKNESS
-                    		),
+                            MobEffects.POISON,
+                            MobEffects.BLINDNESS,
+                            MobEffects.HUNGER,
+                            MobEffects.CONFUSION,
+                            MobEffects.WITHER,
+                            MobEffects.MOVEMENT_SLOWDOWN,
+                            MobEffects.WEAKNESS
+                    ),
                     noAuraEffects()
             ));
 
@@ -1474,7 +2082,7 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    5, 0f, 4, 240,
+                    5, 0f, 4, 840,
                     nopatches(),
                     noAddEffects(),
                     preventEffects(
@@ -1500,7 +2108,7 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    5, 0f, 4, 240,
+                    5, 0f, 4, 840,
                     patches(OverlayPos.HUMANOID_HEAD,
                             newmatrix().setTranslate(0.3075f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
                     addEffects(
@@ -1510,652 +2118,60 @@ public class ItemRegistry {
                     noAuraEffects()
             ));
 
-    public static final RegistryObject<BrimmArmor> TMSPMG_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(CIVILIAN_MEDIC_H, 1),
-                    ig(Items.NETHERITE_INGOT, 1),
-                    ig(Items.DIAMOND, 13),
-                    ig(Items.IRON_INGOT, 5)),
-            "tmspmg_h",
-            generateArmorSupplierHelmet("tmspmg_h", BrimmRarity.EPIC,
+    public static final RegistryObject<BrimmArmor> HORSE = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
+                    ig(DIAMOND_PLATE, 2),
+                    ig(IRON_PLATE, 5),
+                    ig(Items.LEATHER, 10),
+                    ig(Items.BROWN_DYE, 5)),
+            "horse",
+            generateArmorSupplierChestplate("horse", BrimmRarity.RARE,
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    5, 0f, 5, 310,
-                    nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> BERSERK_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(OSPREY_H, 1),
-                    ig(Items.NETHERITE_INGOT, 1),
-                    ig(Items.DIAMOND, 15),
-                    ig(Items.IRON_INGOT, 20)),
-            "berserk_h",
-            generateArmorSupplierHelmet("berserk_h", BrimmRarity.EPIC,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    5, 0f, 5, 310,
-                    nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> VANDERER_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(Items.NETHERITE_INGOT, 1),
-                    ig(Items.DIAMOND, 15),
-                    ig(Items.IRON_INGOT, 35),
-                    ig(Items.LEATHER, 5)),
-            "vanderer_h",
-            generateArmorSupplierHelmet("vanderer_h", BrimmRarity.EPIC,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    5, 0f, 5, 310,
-                    nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> BYDLOVKA_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(RATNIK_VETERAN_H, 1),
-                    ig(Items.NETHERITE_INGOT, 1),
-                    ig(Items.DIAMOND, 5)),
-            "bydlovka_h",
-            generateArmorSupplierHelmet("bydlovka_h", BrimmRarity.EPIC,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    5, 0f, 5, 310,
-                    patches(OverlayPos.HUMANOID_HEAD,
-                            newmatrix().setTranslate(0.288f, -0.544f, -0.097f).setRotate(0, -90, -16).setScale(0.19f, 0.17f, 1)),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> CONCORD_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(Items.NETHERITE_INGOT, 1),
-                    ig(Items.DIAMOND, 13),
-                    ig(Items.IRON_INGOT, 35),
-                    ig(Items.LEATHER, 5)),
-            "concord_h",
-            generateArmorSupplierHelmet("concord_h", BrimmRarity.EPIC,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    5, 0f, 5, 310,
-                    nopatches(),
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
+                    5, 1, 9, 840,
+                    patches(OverlayPos.HUMANOID_TORSO,
+                            newmatrix().setTranslate(-0.062f, 0.132f, -0.199f).setRotate(-12, 0, 0).setScale(0.15f, 0.1385f, 1)),
                     addEffects(
-                            stdEff(MobEffects.FIRE_RESISTANCE),
-                            stdEff(MobEffects.REGENERATION, 2)
+                            stdEff(MobEffects.FIRE_RESISTANCE)
                     ),
                     noPreventEffects(),
                     noAuraEffects()
             ));
 
-    public static final RegistryObject<BrimmArmor> TARO_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(CQB_KIT_H, 1),
-                    ig(Items.NETHERITE_INGOT, 1),
-                    ig(Items.DIAMOND, 5)),
-            "taro_h",
-            generateArmorSupplierHelmet("taro_h", BrimmRarity.EPIC,
+    public static final RegistryObject<BrimmArmor> SPN = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
+                    ig(DIAMOND_PLATE, 2),
+                    ig(IRON_PLATE, 5),
+                    ig(Items.LEATHER, 10),
+                    ig(Items.BROWN_DYE, 5)),
+            "spn",
+            generateArmorSupplierChestplate("spn", BrimmRarity.RARE,
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    5, 0f, 5, 310,
-                    patches(OverlayPos.HUMANOID_HEAD,
-                            newmatrix().setTranslate(0.3075f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
+                    5, 1, 9, 840,
+                    patches(OverlayPos.HUMANOID_TORSO,
+                            newmatrix().setTranslate(-0.134f, 0.224f, -0.2974f).setRotate(-5, 0, 0).setScale(0.127f, 0.1379f, 1)),
                     addEffects(
-                            stdEff(MobEffects.FIRE_RESISTANCE),
-                            stdEff(MobEffects.NIGHT_VISION)
+                            stdEff(MobEffects.FIRE_RESISTANCE)
                     ),
-                    preventEffects(
-                            MobEffects.POISON,
-                            MobEffects.BLINDNESS,
-                            MobEffects.HUNGER,
-                            MobEffects.CONFUSION,
-                            MobEffects.WITHER,
-                            MobEffects.MOVEMENT_SLOWDOWN,
-                            MobEffects.WEAKNESS
-                    ),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> MEDIC_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(CIVILIAN_MEDIC_H, 1),
-                    ig(Items.NETHERITE_INGOT, 1),
-                    ig(Items.DIAMOND, 13),
-                    ig(Items.IRON_INGOT, 5)),
-            "medic_h",
-            generateArmorSupplierHelmet("medic_h", BrimmRarity.EPIC,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    5, 0f, 5, 310,
-                    patches(OverlayPos.HUMANOID_HEAD,
-                    		newmatrix().setTranslate(0.3075f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
-                    addEffects(
-                    		stdEff(MobEffects.REGENERATION, 3)
-                    		),
                     noPreventEffects(),
                     noAuraEffects()
             ));
 
-    public static final RegistryObject<BrimmArmor> MAID_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(CIVILIAN_H, 1),
-                    ig(Items.NETHERITE_INGOT, 1),
-                    ig(Items.DIAMOND, 13),
-                    ig(Items.IRON_INGOT, 20)),
-            "maid_h",
-            generateArmorSupplierHelmet("maid_h", BrimmRarity.EPIC,
+    public static final RegistryObject<BrimmArmor> GUARD = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
+                    ig(PMC, 1),
+                    ig(DIAMOND_PLATE, 2),
+                    ig(Items.YELLOW_DYE, 5)),
+            "guard",
+            generateArmorSupplierChestplate("guard", BrimmRarity.RARE,
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    5, 0f, 5, 310,
-                    patches(OverlayPos.HUMANOID_HEAD,
-                            newmatrix().setTranslate(0.3075f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> KILLA_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(OSPREY_H, 1),
-                    ig(Items.NETHERITE_INGOT, 1),
-                    ig(Items.DIAMOND, 13),
-                    ig(Items.IRON_INGOT, 20)),
-            "killa_h",
-            generateArmorSupplierHelmet("killa_h", BrimmRarity.EPIC,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    5, 0f, 5, 310,
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
+                    5, 1, 9, 840,
                     nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> SAPER_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(VIETNAMESE_BASIC_H, 1),
-                    ig(Items.NETHERITE_INGOT, 1),
-                    ig(Items.DIAMOND, 13),
-                    ig(Items.IRON_INGOT, 20)),
-            "saper_h",
-            generateArmorSupplierHelmet("saper_h", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    5, 0f, 5, 310,
-                    nopatches(),
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> GHOST_H = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
-                    ig(OSPREY_H, 1),
-                    ig(Items.NETHERITE_INGOT, 1),
-                    ig(Items.DIAMOND, 13),
-                    ig(Items.IRON_INGOT, 20),
-                    ig(Items.WITHER_SKELETON_SKULL, 1)),
-            "ghost_h",
-            generateArmorSupplierHelmet("ghost_h", BrimmRarity.EPIC,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
-                    5, 0f, 5, 310,
-                    patches(OverlayPos.HUMANOID_HEAD,
-                            newmatrix().setTranslate(0.3075f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
-                    addEffects(
-                    		stdEff(MobEffects.NIGHT_VISION)
-                    		),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-    
-    // --- LEGGINGS ---
-
-    public static final RegistryObject<BrimmArmor> BASE_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(Items.IRON_INGOT, 4),
-                    ig(Items.LEATHER, 10)),
-            "base_p",
-            generateArmorSupplierLeggings("base_p", BrimmRarity.COMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    2f, 0f, 6, 190,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-    ));
-
-    public static final RegistryObject<BrimmArmor> CIVILIAN_KNEEPADS_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(Items.IRON_INGOT, 4),
-                    ig(Items.LEATHER, 10)),
-            "civilian_kneepads_p",
-            generateArmorSupplierLeggings("civilian_kneepads_p", BrimmRarity.COMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    2f, 0f, 6, 190,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> US_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(Items.IRON_INGOT, 4),
-                    ig(Items.LEATHER, 10)),
-            "us_p",
-            generateArmorSupplierLeggings("us_p", BrimmRarity.COMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    2f, 0f, 6, 190,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> OSPREY_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(Items.IRON_INGOT, 4),
-                    ig(Items.LEATHER, 10)),
-            "osprey_p",
-            generateArmorSupplierLeggings("osprey_p", BrimmRarity.COMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    2f, 0f, 6, 190,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> RANTIK_BASIC_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(Items.IRON_INGOT, 4),
-                    ig(Items.LEATHER, 10)),
-            "ratnik_basic_p",
-            generateArmorSupplierLeggings("ratnik_basic_p", BrimmRarity.COMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    2f, 0f, 6, 190,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> DEFENDER_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(Items.IRON_INGOT, 4),
-                    ig(Items.LEATHER, 10)),
-            "defender_p",
-            generateArmorSupplierLeggings("defender_p", BrimmRarity.COMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    2f, 0f, 6, 190,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> UKRAINIAN_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(Items.IRON_INGOT, 4),
-                    ig(Items.LEATHER, 10)),
-            "ukrainian_p",
-            generateArmorSupplierLeggings("ukrainian_p", BrimmRarity.COMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    2f, 0f, 6, 190,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> CIVILIAN_MEDIC_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(CIVILIAN_KNEEPADS_P, 1),
-                    ig(Items.IRON_INGOT, 15),
-                    ig(Items.LEATHER, 10)),
-            "civilian_medic_p",
-            generateArmorSupplierLeggings("civilian_medic_p", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    2f, 0f, 7, 240,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> UKRAINIAN_MOBILIZED_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(UKRAINIAN_P, 1),
-                    ig(Items.IRON_INGOT, 15),
-                    ig(Items.LEATHER, 10)),
-            "ukrainian_mobilized_p",
-            generateArmorSupplierLeggings("ukrainian_mobilized_p", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    2f, 0f, 7, 240,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> DEFENDER_MOBILIZED_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(DEFENDER_P, 1),
-                    ig(Items.IRON_INGOT, 15),
-                    ig(Items.LEATHER, 10)),
-            "defender_mobilized_p",
-            generateArmorSupplierLeggings("defender_mobilized_p", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    2f, 0f, 7, 240,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> US_MOBILIZED_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(US_P, 1),
-                    ig(Items.IRON_INGOT, 15),
-                    ig(Items.LEATHER, 10)),
-            "us_mobilized_p",
-            generateArmorSupplierLeggings("us_mobilized_p", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    2f, 0f, 7, 240,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> A_POLICE_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(BASE_P, 1),
-                    ig(Items.IRON_INGOT, 15),
-                    ig(Items.LEATHER, 10)),
-            "a_police_p",
-            generateArmorSupplierLeggings("a_police_p", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    2f, 0f, 7, 240,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> R_POLICE_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(BASE_P, 1),
-                    ig(Items.IRON_INGOT, 15),
-                    ig(Items.LEATHER, 10)),
-            "r_police_p",
-            generateArmorSupplierLeggings("r_police_p", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    2f, 0f, 7, 240,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> RATNIK_MOBILIZED_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(RANTIK_BASIC_P, 1),
-                    ig(Items.IRON_INGOT, 15),
-                    ig(Items.LEATHER, 10)),
-            "ratnik_mobilized_p",
-            generateArmorSupplierLeggings("ratnik_mobilized_p", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    2f, 0f, 7, 240,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> GENERIC_URBAN_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(Items.IRON_INGOT, 19),
-                    ig(Items.LEATHER, 20)),
-            "generic_urban_p",
-            generateArmorSupplierLeggings("generic_urban_p", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    2f, 0f, 7, 240,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> GENERIC_DARK_TAN_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(Items.IRON_INGOT, 19),
-                    ig(Items.LEATHER, 20)),
-            "generic_dark_tan_p",
-            generateArmorSupplierLeggings("generic_dark_tan_p", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    2f, 0f, 7, 240,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> RATNIK_VETERAN_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(RATNIK_MOBILIZED_P, 1),
-                    ig(Items.DIAMOND, 5),
-                    ig(Items.IRON_INGOT, 5)),
-            "ratnik_veteran_p",
-            generateArmorSupplierLeggings("ratnik_veteran_p", BrimmRarity.RARE,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    4f, 0f, 7, 280,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> HAZARD_KIT_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(DEFENDER_MOBILIZED_P, 1),
-                    ig(Items.DIAMOND, 5),
-                    ig(Items.IRON_INGOT, 5)),
-            "hazard_kit_p",
-            generateArmorSupplierLeggings("hazard_kit_p", BrimmRarity.RARE,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    4f, 0f, 7, 280,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> US_VETERAN_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(US_MOBILIZED_P, 1),
-                    ig(Items.DIAMOND, 5),
-                    ig(Items.IRON_INGOT, 5)),
-            "us_veteran_p",
-            generateArmorSupplierLeggings("us_veteran_p", BrimmRarity.RARE,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    4f, 0f, 7, 280,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> UKRAINIAN_VETERAN_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(UKRAINIAN_MOBILIZED_P, 1),
-                    ig(Items.DIAMOND, 5),
-                    ig(Items.IRON_INGOT, 5)),
-            "ukrainian_veteran_p",
-            generateArmorSupplierLeggings("ukrainian_veteran_p", BrimmRarity.RARE,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    4f, 0f, 7, 280,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> SWAT_KIT_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(A_POLICE_P, 1),
-                    ig(Items.DIAMOND, 5),
-                    ig(Items.IRON_INGOT, 5)),
-            "swat_kit_p",
-            generateArmorSupplierLeggings("swat_kit_p", BrimmRarity.RARE,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    4f, 0f, 7, 280,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> SOBR_KIT_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(R_POLICE_P, 1),
-                    ig(Items.DIAMOND, 5),
-                    ig(Items.IRON_INGOT, 5)),
-            "sobr_kit_p",
-            generateArmorSupplierLeggings("sobr_kit_p", BrimmRarity.RARE,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    4f, 0f, 7, 280,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> CQB_KIT_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(RATNIK_MOBILIZED_P, 1),
-                    ig(Items.DIAMOND, 5),
-                    ig(Items.IRON_INGOT, 20),
-                    ig(Items.LEATHER, 10)),
-            "cqb_kit_p",
-            generateArmorSupplierLeggings("cqb_kit_p", BrimmRarity.RARE,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    4f, 0f, 7, 280,
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
@@ -2174,7 +2190,63 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    4f, 0f, 7, 280,
+                    4f, 0f, 7, 840,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> GENERIC_BROWN_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(Items.DIAMOND, 5),
+                    ig(Items.IRON_INGOT, 25),
+                    ig(Items.LEATHER, 25)),
+            "generic_brown_b",
+            generateArmorSupplierBoots("generic_brown_b", BrimmRarity.RARE,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    3f, 0f, 4, 840,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> TMSPMG_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(CIVILIAN_MEDIC_H, 1),
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 13),
+                    ig(Items.IRON_INGOT, 5)),
+            "tmspmg_h",
+            generateArmorSupplierHelmet("tmspmg_h", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    5, 0f, 5, 930,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> TMSPMG = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
+                    ig(CIVILIAN_MEDIC, 1),
+                    ig(NETHER_PLATE, 2),
+                    ig(DIAMOND_PLATE, 2),
+                    ig(Items.YELLOW_DYE, 5),
+                    ig(Items.CACTUS, 3)),
+            "tmspmg",
+            generateArmorSupplierChestplate("tmspmg", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
+                    5, 1, 10, 930,
+                    nopatches(),
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
@@ -2194,596 +2266,7 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    4f, 0f, 8, 310,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> BERSERK_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(OSPREY_P, 1),
-                    ig(Items.NETHERITE_INGOT, 1),
-                    ig(Items.DIAMOND, 10),
-                    ig(Items.IRON_INGOT, 20),
-                    ig(Items.LEATHER, 10)),
-            "berserk_p",
-            generateArmorSupplierLeggings("berserk_p", BrimmRarity.EPIC,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    4f, 0f, 8, 310,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> BYDLOVKA_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(RATNIK_VETERAN_P, 1),
-                    ig(Items.NETHERITE_INGOT, 1),
-                    ig(Items.DIAMOND, 5)),
-            "bydlovka_p",
-            generateArmorSupplierLeggings("bydlovka_p", BrimmRarity.EPIC,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    4f, 0f, 8, 310,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> CONCORD_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(Items.NETHERITE_INGOT, 1),
-                    ig(Items.DIAMOND, 10),
-                    ig(Items.IRON_INGOT, 24),
-                    ig(Items.LEATHER, 20)),
-            "concord_p",
-            generateArmorSupplierLeggings("concord_p", BrimmRarity.EPIC,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    4f, 0f, 8, 310,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> TARO_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(CQB_KIT_P, 1),
-                    ig(Items.NETHERITE_INGOT, 1),
-                    ig(Items.DIAMOND, 5)),
-            "taro_p",
-            generateArmorSupplierLeggings("taro_p", BrimmRarity.EPIC,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    4f, 0f, 8, 310,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> GENERIC_LIGHT_TAN_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(Items.NETHERITE_INGOT, 1),
-                    ig(Items.DIAMOND, 10),
-                    ig(Items.IRON_INGOT, 24),
-                    ig(Items.LEATHER, 20)),
-            "generic_light_tan_p",
-            generateArmorSupplierLeggings("generic_light_tan_p", BrimmRarity.EPIC,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    4f, 0f, 8, 310,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> GHOST_P = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
-                    ig(Items.NETHERITE_INGOT, 1),
-                    ig(Items.DIAMOND, 10),
-                    ig(Items.IRON_INGOT, 24),
-                    ig(Items.LEATHER, 20)),
-            "ghost_p",
-            generateArmorSupplierLeggings("ghost_p", BrimmRarity.EPIC,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
-                    4f, 0f, 8, 310,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    // --- BOOTS ---
-
-    public static final RegistryObject<BrimmArmor> BASE_B = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
-                    ig(Items.IRON_INGOT, 5),
-                    ig(Items.LEATHER, 5)),
-            "base_b",
-            generateArmorSupplierBoots("base_b", BrimmRarity.COMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    2f, 0f, 3, 190,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> CIVILIAN_B = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
-                    ig(Items.IRON_INGOT, 5),
-                    ig(Items.LEATHER, 5)),
-            "civilian_b",
-            generateArmorSupplierBoots("civilian_b", BrimmRarity.COMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    2f, 0f, 3, 190,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> US_B = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
-                    ig(Items.IRON_INGOT, 5),
-                    ig(Items.LEATHER, 5)),
-            "us_b",
-            generateArmorSupplierBoots("us_b", BrimmRarity.COMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    2f, 0f, 3, 190,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> UKRAINIAN_B = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
-                    ig(Items.IRON_INGOT, 5),
-                    ig(Items.LEATHER, 5)),
-            "ukrainian_b",
-            generateArmorSupplierBoots("ukrainian_b", BrimmRarity.COMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    2f, 0f, 3, 190,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> OSPREY_B = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
-                    ig(Items.IRON_INGOT, 5),
-                    ig(Items.LEATHER, 5)),
-            "osprey_b",
-            generateArmorSupplierBoots("osprey_b", BrimmRarity.COMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    2f, 0f, 3, 190,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> RATNIK_B = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
-                    ig(Items.IRON_INGOT, 5),
-                    ig(Items.LEATHER, 5)),
-            "ratnik_b",
-            generateArmorSupplierBoots("ratnik_b", BrimmRarity.COMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    2f, 0f, 3, 190,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> DEFENDER_B = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
-                    ig(Items.IRON_INGOT, 5),
-                    ig(Items.LEATHER, 5)),
-            "defender_b",
-            generateArmorSupplierBoots("defender_b", BrimmRarity.COMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    2f, 0f, 3, 190,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> CIVILIAN_MEDIC_B = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
-                    ig(CIVILIAN_B, 1),
-                    ig(Items.IRON_INGOT, 15),
-                    ig(Items.LEATHER, 20)),
-            "civilian_medic_b",
-            generateArmorSupplierBoots("civilian_medic_b", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    2f, 0f, 4, 240,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> UKRAINIAN_MOBILIZED_B = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
-                    ig(UKRAINIAN_B, 1),
-                    ig(Items.IRON_INGOT, 15),
-                    ig(Items.LEATHER, 20)),
-            "ukrainian_mobilized_b",
-            generateArmorSupplierBoots("ukrainian_mobilized_b", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    2f, 0f, 4, 240,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> DEFENDER_MOBILIZED_B = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
-                    ig(DEFENDER_B, 1),
-                    ig(Items.IRON_INGOT, 15),
-                    ig(Items.LEATHER, 20)),
-            "defender_mobilized_b",
-            generateArmorSupplierBoots("defender_mobilized_b", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    2f, 0f, 4, 240,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> US_MOBILIZED_B = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
-                    ig(US_B, 1),
-                    ig(Items.IRON_INGOT, 15),
-                    ig(Items.LEATHER, 20)),
-            "us_mobilized_b",
-            generateArmorSupplierBoots("us_mobilized_b", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    2f, 0f, 4, 240,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> A_POLICE_B = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
-                    ig(BASE_B, 1),
-                    ig(Items.IRON_INGOT, 15),
-                    ig(Items.LEATHER, 20)),
-            "a_police_b",
-            generateArmorSupplierBoots("a_police_b", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    2f, 0f, 4, 240,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> R_POLICE_B = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
-                    ig(BASE_B, 1),
-                    ig(Items.IRON_INGOT, 15),
-                    ig(Items.LEATHER, 20)),
-            "r_police_b",
-            generateArmorSupplierBoots("r_police_b", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    2f, 0f, 4, 240,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> RATNIK_MOBILIZED_B = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
-                    ig(RATNIK_B, 1),
-                    ig(Items.IRON_INGOT, 15),
-                    ig(Items.LEATHER, 20)),
-            "ratnik_mobilized_b",
-            generateArmorSupplierBoots("ratnik_mobilized_b", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    2f, 0f, 4, 240,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> GENERIC_URBAN_B = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
-                    ig(Items.IRON_INGOT, 20),
-                    ig(Items.LEATHER, 25)),
-            "generic_urban_b",
-            generateArmorSupplierBoots("generic_urban_b", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    2f, 0f, 4, 240,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> GENERIC_DARK_TAN_B = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
-                    ig(Items.IRON_INGOT, 20),
-                    ig(Items.LEATHER, 25)),
-            "generic_dark_tan_b",
-            generateArmorSupplierBoots("generic_dark_tan_b", BrimmRarity.UNCOMMON,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    2f, 0f, 4, 240,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> RATNIK_VETERAN_B = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
-                    ig(RATNIK_MOBILIZED_B, 1),
-                    ig(Items.DIAMOND, 5),
-                    ig(Items.IRON_INGOT, 5)),
-            "ratnik_veteran_b",
-            generateArmorSupplierBoots("ratnik_veteran_b", BrimmRarity.RARE,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    3f, 0f, 4, 280,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> HAZARD_KIT_B = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
-                    ig(DEFENDER_MOBILIZED_B, 1),
-                    ig(Items.DIAMOND, 5),
-                    ig(Items.IRON_INGOT, 5)),
-            "hazard_kit_b",
-            generateArmorSupplierBoots("hazard_kit_b", BrimmRarity.RARE,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    3f, 0f, 4, 280,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> US_VETERAN_B = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
-                    ig(US_MOBILIZED_B, 1),
-                    ig(Items.DIAMOND, 5),
-                    ig(Items.IRON_INGOT, 5)),
-            "us_veteran_b",
-            generateArmorSupplierBoots("us_veteran_b", BrimmRarity.RARE,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    3f, 0f, 4, 280,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> UKRAINIAN_VETERAN_B = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
-                    ig(UKRAINIAN_MOBILIZED_B, 1),
-                    ig(Items.DIAMOND, 5),
-                    ig(Items.IRON_INGOT, 5)),
-            "ukrainian_veteran_b",
-            generateArmorSupplierBoots("ukrainian_veteran_b", BrimmRarity.RARE,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    3f, 0f, 4, 280,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> SWAT_KIT_B = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
-                    ig(A_POLICE_B, 1),
-                    ig(Items.DIAMOND, 5),
-                    ig(Items.IRON_INGOT, 5)),
-            "swat_kit_b",
-            generateArmorSupplierBoots("swat_kit_b", BrimmRarity.RARE,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    3f, 0f, 4, 280,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> SOBR_KIT_B = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
-                    ig(R_POLICE_B, 1),
-                    ig(Items.DIAMOND, 5),
-                    ig(Items.IRON_INGOT, 5)),
-            "sobr_kit_b",
-            generateArmorSupplierBoots("sobr_kit_b", BrimmRarity.RARE,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    3f, 0f, 4, 280,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> CQB_KIT_B = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
-                    ig(BASE_B, 1),
-                    ig(Items.DIAMOND, 5),
-                    ig(Items.IRON_INGOT, 20),
-                    ig(Items.LEATHER, 20)),
-            "cqb_kit_b",
-            generateArmorSupplierBoots("cqb_kit_b", BrimmRarity.RARE,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    3f, 0f, 4, 280,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> PRESS_B = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
-                    ig(CIVILIAN_B, 1),
-                    ig(Items.DIAMOND, 5),
-                    ig(Items.IRON_INGOT, 20),
-                    ig(Items.LEATHER, 20)),
-            "press_b",
-            generateArmorSupplierBoots("press_b", BrimmRarity.RARE,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    3f, 0f, 4, 280,
-                    noAddEffects(),
-                    noPreventEffects(),
-                    noAuraEffects()
-            ));
-
-    public static final RegistryObject<BrimmArmor> GENERIC_BROWN_B = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
-                    ig(Items.DIAMOND, 5),
-                    ig(Items.IRON_INGOT, 25),
-                    ig(Items.LEATHER, 25)),
-            "generic_brown_b",
-            generateArmorSupplierBoots("generic_brown_b", BrimmRarity.RARE,
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    3f, 0f, 4, 280,
+                    4f, 0f, 8, 930,
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
@@ -2803,7 +2286,143 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    3f, 0f, 5, 310,
+                    3f, 0f, 5, 930,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> UKRAINIAN_SABOTEUR_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(UKRAINIAN_VETERAN_H, 1),
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 5)),
+            "ukrainian_saboteur_h",
+            generateArmorSupplierHelmet("ukrainian_saboteur_h", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    5, 0f, 5, 930,
+                    patches(OverlayPos.HUMANOID_HEAD,
+                            newmatrix().setTranslate(0.288f, -0.544f, -0.097f).setRotate(0, -90, -16).setScale(0.19f, 0.17f, 1)),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> UKRAINIAN_SABOTEUR = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
+                    ig(UKRAINIAN_VETERAN, 1),
+                    ig(NETHER_PLATE, 2),
+                    ig(Items.RABBIT_FOOT, 1)),
+            "ukrainian_saboteur",
+            generateArmorSupplierChestplate("ukrainian_saboteur", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
+                    5, 1, 10, 930,
+                    patches(OverlayPos.HUMANOID_TORSO,
+                            newmatrix().setTranslate(-0.07f, 0.162f, -0.218f).setRotate(-19, 0, 0).setScale(0.13f, 0.13f, 1)),
+                    addEffects(
+                            stdEff(MobEffects.ABSORPTION)
+                    ),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> UKRAINIAN_SABOTEUR_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(UKRAINIAN_VETERAN_P, 1),
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 5)),
+            "ukrainian_saboteur_p",
+            generateArmorSupplierLeggings("ukrainian_saboteur_p", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    4f, 0f, 8, 930,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> UKRAINIAN_SABOTEUR_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(UKRAINIAN_VETERAN_B, 1),
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 5)),
+            "ukrainian_saboteur_b",
+            generateArmorSupplierBoots("ukrainian_saboteur_b", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    3f, 0f, 5, 930,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> BERSERK_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(OSPREY_H, 1),
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 15),
+                    ig(Items.IRON_INGOT, 20)),
+            "berserk_h",
+            generateArmorSupplierHelmet("berserk_h", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    5, 0f, 5, 930,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> BERSERK = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
+                    ig(OSPREY, 1),
+                    ig(NETHER_PLATE, 2),
+                    ig(DIAMOND_PLATE, 2),
+                    ig(IRON_PLATE, 5),
+                    ig(Items.IRON_AXE, 1)),
+            "berserk",
+            generateArmorSupplierChestplate("berserk", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
+                    5, 1, 10, 930,
+                    nopatches(),
+                    addEffects(
+                            stdEff(MobEffects.FIRE_RESISTANCE)
+                    ),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> BERSERK_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(OSPREY_P, 1),
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 10),
+                    ig(Items.IRON_INGOT, 20),
+                    ig(Items.LEATHER, 10)),
+            "berserk_p",
+            generateArmorSupplierLeggings("berserk_p", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    4f, 0f, 8, 930,
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
@@ -2824,7 +2443,321 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    3f, 0f, 5, 310,
+                    3f, 0f, 5, 930,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> FBI_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(SWAT_KIT_H, 1),
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 5)),
+            "fbi_h",
+            generateArmorSupplierHelmet("fbi_h", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    5, 0f, 5, 930,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> FBI = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
+                    ig(SWAT_KIT_H, 1),
+                    ig(NETHER_PLATE, 2)),
+            "fbi",
+            generateArmorSupplierChestplate("fbi", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
+                    5, 1, 10, 930,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> FBI_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(SWAT_KIT_P, 1),
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 5)),
+            "fbi_p",
+            generateArmorSupplierLeggings("fbi_p", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    4f, 0f, 8, 930,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> FBI_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(SWAT_KIT_B, 1),
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 10),
+                    ig(Items.IRON_INGOT, 20),
+                    ig(Items.LEATHER, 20)),
+            "fbi_b",
+            generateArmorSupplierBoots("fbi_b", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    3f, 0f, 5, 930,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> FSB_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(SWAT_KIT_H, 1),
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 5)),
+            "fsb_h",
+            generateArmorSupplierHelmet("fsb_h", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    5, 0f, 5, 930,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> FSB = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
+                    ig(SWAT_KIT_H, 1),
+                    ig(NETHER_PLATE, 2)),
+            "fsb",
+            generateArmorSupplierChestplate("fsb", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
+                    5, 1, 10, 930,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> FSB_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(SWAT_KIT_P, 1),
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 5)),
+            "fsb_p",
+            generateArmorSupplierLeggings("fsb_p", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    4f, 0f, 8, 930,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> FSB_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(SWAT_KIT_B, 1),
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 10),
+                    ig(Items.IRON_INGOT, 20),
+                    ig(Items.LEATHER, 20)),
+            "fsb_b",
+            generateArmorSupplierBoots("fsb_b", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    3f, 0f, 5, 930,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> SSO_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(SWAT_KIT_H, 1),
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 5)),
+            "sso_h",
+            generateArmorSupplierHelmet("sso_h", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    5, 0f, 5, 930,
+                    nopatches(),
+                    addEffects(
+                            stdEff(MobEffects.NIGHT_VISION)
+                    ),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> SSO = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
+                    ig(SWAT_KIT_H, 1),
+                    ig(NETHER_PLATE, 2)),
+            "sso",
+            generateArmorSupplierChestplate("sso", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
+                    5, 1, 10, 930,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> SSO_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(SWAT_KIT_P, 1),
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 5)),
+            "sso_p",
+            generateArmorSupplierLeggings("sso_p", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    4f, 0f, 8, 930,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> SSO_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(SWAT_KIT_B, 1),
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 10),
+                    ig(Items.IRON_INGOT, 20),
+                    ig(Items.LEATHER, 20)),
+            "sso_b",
+            generateArmorSupplierBoots("sso_b", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    3f, 0f, 5, 930,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> VANDERER_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 15),
+                    ig(Items.IRON_INGOT, 35),
+                    ig(Items.LEATHER, 5)),
+            "vanderer_h",
+            generateArmorSupplierHelmet("vanderer_h", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    5, 0f, 5, 930,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> VANDERER = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
+                    ig(GUARD, 1),
+                    ig(NETHER_PLATE, 2),
+                    ig(Items.BLAZE_POWDER, 5)),
+            "vanderer",
+            generateArmorSupplierChestplate("vanderer", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
+                    5, 1, 10, 930,
+                    patches(OverlayPos.HUMANOID_TORSO,
+                            newmatrix().setTranslate(-0.07f, 0.287f, -0.228f).setRotate(0, 0, 0).setScale(0.14f, 0.1373f, 1)),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> BYDLOVKA_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(RATNIK_VETERAN_H, 1),
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 5)),
+            "bydlovka_h",
+            generateArmorSupplierHelmet("bydlovka_h", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    5, 0f, 5, 930,
+                    patches(OverlayPos.HUMANOID_HEAD,
+                            newmatrix().setTranslate(0.288f, -0.544f, -0.097f).setRotate(0, -90, -16).setScale(0.19f, 0.17f, 1)),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> BYDLOVKA = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
+                    ig(RATNIK_VETERAN, 1),
+                    ig(NETHER_PLATE, 2),
+                    ig(Items.RABBIT_FOOT, 1)),
+            "bydlovka",
+            generateArmorSupplierChestplate("bydlovka", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
+                    5, 1, 10, 930,
+                    patches(OverlayPos.HUMANOID_TORSO,
+                            newmatrix().setTranslate(-0.07f, 0.162f, -0.218f).setRotate(-19, 0, 0).setScale(0.13f, 0.13f, 1)),
+                    addEffects(
+                            stdEff(MobEffects.FIRE_RESISTANCE)
+                    ),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> BYDLOVKA_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(RATNIK_VETERAN_P, 1),
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 5)),
+            "bydlovka_p",
+            generateArmorSupplierLeggings("bydlovka_p", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    4f, 0f, 8, 930,
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
@@ -2832,7 +2765,7 @@ public class ItemRegistry {
 
     public static final RegistryObject<BrimmArmor> BYDLOVKA_B = registerItemAndExecute(
             addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
-                    ig(RATNIK_MOBILIZED_B, 1),
+                    ig(RATNIK_VETERAN_B, 1),
                     ig(Items.NETHERITE_INGOT, 1),
                     ig(Items.DIAMOND, 5)),
             "bydlovka_b",
@@ -2843,7 +2776,148 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    3f, 0f, 5, 310,
+                    3f, 0f, 5, 930,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> QVIK_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 13),
+                    ig(Items.IRON_INGOT, 35),
+                    ig(Items.LEATHER, 5)),
+            "qvik_h",
+            generateArmorSupplierHelmet("qvik_h", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    5, 0f, 5, 930,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> QVIK = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
+                    ig(NETHER_PLATE, 2),
+                    ig(DIAMOND_PLATE, 2),
+                    ig(IRON_PLATE, 5),
+                    ig(Items.LEATHER, 10),
+                    ig(Items.REDSTONE, 5)),
+            "qvik",
+            generateArmorSupplierChestplate("qvik", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
+                    5, 1, 10, 930,
+                    nopatches(),
+                    addEffects(
+                            stdEff(MobEffects.SATURATION)
+                    ),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> QVIK_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 10),
+                    ig(Items.IRON_INGOT, 24),
+                    ig(Items.LEATHER, 20)),
+            "qvik_p",
+            generateArmorSupplierLeggings("qvik_p", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    4f, 0f, 8, 930,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> QVIK_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 10),
+                    ig(Items.IRON_INGOT, 25),
+                    ig(Items.LEATHER, 25)),
+            "qvik_b",
+            generateArmorSupplierBoots("qvik_b", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    3f, 0f, 5, 930,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> CONCORD_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 13),
+                    ig(Items.IRON_INGOT, 35),
+                    ig(Items.LEATHER, 5)),
+            "concord_h",
+            generateArmorSupplierHelmet("concord_h", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    5, 0f, 5, 930,
+                    nopatches(),
+                    addEffects(
+                            stdEff(MobEffects.FIRE_RESISTANCE),
+                            stdEff(MobEffects.REGENERATION, 2)
+                    ),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> CONCORD = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
+                    ig(NETHER_PLATE, 2),
+                    ig(DIAMOND_PLATE, 2),
+                    ig(IRON_PLATE, 5),
+                    ig(Items.LEATHER, 10),
+                    ig(Items.TNT, 5)),
+            "concord",
+            generateArmorSupplierChestplate("concord", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
+                    5, 1, 10, 930,
+                    nopatches(),
+                    addEffects(
+                            stdEff(MobEffects.FIRE_RESISTANCE)
+                    ),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> CONCORD_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 10),
+                    ig(Items.IRON_INGOT, 24),
+                    ig(Items.LEATHER, 20)),
+            "concord_p",
+            generateArmorSupplierLeggings("concord_p", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    4f, 0f, 8, 930,
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
@@ -2863,7 +2937,72 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    3f, 0f, 5, 310,
+                    3f, 0f, 5, 930,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> TARO_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(CQB_KIT_H, 1),
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 5)),
+            "taro_h",
+            generateArmorSupplierHelmet("taro_h", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    5, 0f, 5, 930,
+                    patches(OverlayPos.HUMANOID_HEAD,
+                            newmatrix().setTranslate(0.3075f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
+                    addEffects(
+                            stdEff(MobEffects.FIRE_RESISTANCE),
+                            stdEff(MobEffects.NIGHT_VISION)
+                    ),
+                    preventEffects(
+                            MobEffects.POISON,
+                            MobEffects.BLINDNESS,
+                            MobEffects.HUNGER,
+                            MobEffects.CONFUSION,
+                            MobEffects.WITHER,
+                            MobEffects.MOVEMENT_SLOWDOWN,
+                            MobEffects.WEAKNESS
+                    ),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> TARO = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
+                    ig(CQB_KIT, 1),
+                    ig(NETHER_PLATE, 2),
+                    ig(Items.BLACK_DYE, 5)),
+            "taro",
+            generateArmorSupplierChestplate("taro", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
+                    5, 1, 10, 930,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> TARO_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(CQB_KIT_P, 1),
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 5)),
+            "taro_p",
+            generateArmorSupplierLeggings("taro_p", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    4f, 0f, 8, 930,
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
@@ -2882,7 +3021,86 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    3f, 0f, 5, 310,
+                    3f, 0f, 5, 930,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> MEDIC_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(CIVILIAN_MEDIC_H, 1),
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 13),
+                    ig(Items.IRON_INGOT, 5)),
+            "medic_h",
+            generateArmorSupplierHelmet("medic_h", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    5, 0f, 5, 930,
+                    patches(OverlayPos.HUMANOID_HEAD,
+                            newmatrix().setTranslate(0.3075f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
+                    addEffects(
+                            stdEff(MobEffects.REGENERATION, 3)
+                    ),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> MEDIC = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
+                    ig(CIVILIAN_MEDIC, 1),
+                    ig(NETHER_PLATE, 2),
+                    ig(DIAMOND_PLATE, 2),
+                    ig(Items.GOLDEN_APPLE, 5)),
+            "medic",
+            generateArmorSupplierChestplate("medic", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
+                    5, 1, 10, 930,
+                    nopatches(),
+                    addEffects(
+                            stdEff(MobEffects.REGENERATION, 3)
+                    ),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> MAID_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(CIVILIAN_H, 1),
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 13),
+                    ig(Items.IRON_INGOT, 20)),
+            "maid_h",
+            generateArmorSupplierHelmet("maid_h", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    5, 0f, 5, 930,
+                    patches(OverlayPos.HUMANOID_HEAD,
+                            newmatrix().setTranslate(0.3075f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> MAID = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
+                    ig(CIVILIAN, 1),
+                    ig(NETHER_PLATE, 2),
+                    ig(DIAMOND_PLATE, 2),
+                    ig(IRON_PLATE, 3),
+                    ig(Items.MILK_BUCKET, 1)),
+            "maid",
+            generateArmorSupplierChestplate("maid", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
+                    5, 1, 10, 930,
+                    nopatches(),
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
@@ -2903,27 +3121,62 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    3f, 0f, 5, 310,
+                    3f, 0f, 5, 930,
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
             ));
 
-    public static final RegistryObject<BrimmArmor> GHOST_B = registerItemAndExecute(
-            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+    public static final RegistryObject<BrimmArmor> KILLA_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(OSPREY_H, 1),
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 13),
+                    ig(Items.IRON_INGOT, 20)),
+            "killa_h",
+            generateArmorSupplierHelmet("killa_h", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    5, 0f, 5, 930,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> KILLA = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
+                    ig(HAZARD_KIT, 1),
+                    ig(NETHER_PLATE, 2),
+                    ig(Items.FIRE_CHARGE, 1)),
+            "killa",
+            generateArmorSupplierChestplate("killa", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
+                    5, 1, 10, 930,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> GENERIC_LIGHT_TAN_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
                     ig(Items.NETHERITE_INGOT, 1),
                     ig(Items.DIAMOND, 10),
-                    ig(Items.IRON_INGOT, 25),
-                    ig(Items.LEATHER, 25)),
-            "ghost_b",
-            generateArmorSupplierBoots("ghost_b", BrimmRarity.EPIC,
+                    ig(Items.IRON_INGOT, 24),
+                    ig(Items.LEATHER, 20)),
+            "generic_light_tan_p",
+            generateArmorSupplierLeggings("generic_light_tan_p", BrimmRarity.EPIC,
                     newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
                     newRTSMComp()
-                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
-                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    3f, 0f, 5, 310,
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    4f, 0f, 8, 930,
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
@@ -2943,7 +3196,131 @@ public class ItemRegistry {
                     newRTSMComp()
                             .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
                             .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
-                    3f, 0f, 5, 310,
+                    3f, 0f, 5, 930,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> SAPER_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(VIETNAMESE_BASIC_H, 1),
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 13),
+                    ig(Items.IRON_INGOT, 20)),
+            "saper_h",
+            generateArmorSupplierHelmet("saper_h", BrimmRarity.UNCOMMON,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    5, 0f, 5, 930,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> SAPER = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
+                    ig(VIETNAMESE_BASIC, 1),
+                    ig(NETHER_PLATE, 2),
+                    ig(DIAMOND_PLATE, 2),
+                    ig(IRON_PLATE, 3),
+                    ig(Items.TNT, 3)),
+            "saper",
+            generateArmorSupplierChestplate("saper", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
+                    5, 1, 10, 930,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    public static final RegistryObject<BrimmArmor> GHOST_H = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.HELMET,
+                    ig(OSPREY_H, 1),
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 13),
+                    ig(Items.IRON_INGOT, 20),
+                    ig(Items.WITHER_SKELETON_SKULL, 1)),
+            "ghost_h",
+            generateArmorSupplierHelmet("ghost_h", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(100f)),
+                    5, 0f, 5, 930,
+                    patches(OverlayPos.HUMANOID_HEAD,
+                            newmatrix().setTranslate(0.3075f, -0.542f, -0.09f).setRotate(0, -90, -13).setScale(0.18f, 0.17f, 1)),
+                    addEffects(
+                            stdEff(MobEffects.NIGHT_VISION)
+                    ),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    // --- LEGGINGS ---
+
+    public static final RegistryObject<BrimmArmor> GHOST = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.CHESTPLATE,
+                    ig(OSPREY, 1),
+                    ig(NETHER_PLATE, 2),
+                    ig(DIAMOND_PLATE, 2),
+                    ig(IRON_PLATE, 3),
+                    ig(Items.BLACK_DYE, 5)),
+            "ghost",
+            generateArmorSupplierChestplate("ghost", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix())
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(50f)),
+                    5, 1, 10, 930,
+                    nopatches(),
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    // --- HELMETS ---
+
+    public static final RegistryObject<BrimmArmor> GHOST_P = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.LEGGINGS,
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 10),
+                    ig(Items.IRON_INGOT, 24),
+                    ig(Items.LEATHER, 20)),
+            "ghost_p",
+            generateArmorSupplierLeggings("ghost_p", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.14f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(20)),
+                    4f, 0f, 8, 930,
+                    noAddEffects(),
+                    noPreventEffects(),
+                    noAuraEffects()
+            ));
+
+    // --- BOOTS ---
+
+    public static final RegistryObject<BrimmArmor> GHOST_B = registerItemAndExecute(
+            addTabAndSetCraft(armors_tab_content, ArmorItem.Type.BOOTS,
+                    ig(Items.NETHERITE_INGOT, 1),
+                    ig(Items.DIAMOND, 10),
+                    ig(Items.IRON_INGOT, 25),
+                    ig(Items.LEATHER, 25)),
+            "ghost_b",
+            generateArmorSupplierBoots("ghost_b", BrimmRarity.EPIC,
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    newRTSMComp()
+                            .set(RTSMatricesCompound.key_armor_render, newStandardArmorRenderMatrix().setTranslate(-0.13f,0.75f,0))
+                            .set(RTSMatricesCompound.key_workbench_render, newStandardWorkbenchRenderMatrix(10)),
+                    3f, 0f, 5, 930,
                     noAddEffects(),
                     noPreventEffects(),
                     noAuraEffects()
